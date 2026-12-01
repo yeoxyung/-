@@ -1,0 +1,139 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Pretendard Variable", Pretendard, "Noto Sans KR", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "SamsungOne", "Malgun Gothic", sans-serif;
+}
+
+:root {
+  color-scheme: light;
+  --bg-cream: #FFF9EB;
+  --accent-butter: #F7E6A1;
+  --point-peach: #F6C6AD;
+  --point-pink: #F3D1DC;
+  --cocoa: #765B48;
+  --cocoa-deep: #553F30;
+  --cocoa-muted: #8C705B;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--bg-cream);
+    color: var(--cocoa);
+    font-family: "Pretendard Variable", Pretendard, "Noto Sans KR", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "SamsungOne", "Malgun Gothic", sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    background-color: var(--bg-cream);
+    color: var(--cocoa);
+    min-height: 100vh;
+    min-height: 100dvh;
+    overflow-x: hidden;
+    overflow-x: clip;
+    -webkit-tap-highlight-color: rgba(118, 91, 72, 0.12);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+
+  button,
+  a,
+  [role="button"] {
+    touch-action: manipulation;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: "Jua", "Pretendard Variable", Pretendard, "Noto Sans KR", -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+    font-weight: 400;
+    letter-spacing: -0.01em;
+  }
+}
+
+/* Mobile readability: 16px body text & 1.6 line-height (also prevents iOS Safari input auto-zoom) */
+@media screen and (max-width: 767px) {
+  body {
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  main p:not(.font-display),
+  main li:not(.font-display),
+  [role="dialog"] p:not(.font-display):not(.text-\[11px\]),
+  [role="dialog"] li:not(.font-display) {
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  input:not([type="checkbox"]):not([type="radio"]):not([type="range"]),
+  textarea,
+  select {
+    font-size: 16px;
+    line-height: 1.6;
+  }
+}
+
+.font-display {
+  font-family: "Jua", "Pretendard Variable", Pretendard, "Noto Sans KR", -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  font-weight: 400;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 4.5s ease-in-out infinite;
+}
+
+@keyframes reviewMarqueeLeft {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.review-marquee-viewport {
+  overflow: hidden;
+}
+
+.review-marquee-track {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation: reviewMarqueeLeft 62s linear infinite;
+}
+
+.review-marquee-viewport:hover .review-marquee-track,
+.review-marquee-viewport:focus-within .review-marquee-track {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-float-slow {
+    animation: none;
+  }
+  .review-marquee-viewport {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  .review-marquee-track {
+    animation: none;
+  }
+}
