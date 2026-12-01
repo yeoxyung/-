@@ -947,7 +947,9 @@ function sanitizeGuestOrderEntry(order: GuestOrderRecord): GuestOrderRecord {
     const clean: OrderItemPayload = {
       productId: String(item.productId).slice(0, 64),
       name: String(item.name).slice(0, 80),
-      image: String(item.image || '/src/assets/images/slime_clear_crystal_1794925063233.jpg').slice(0, 300),
+      image: String(
+        item.image || `${import.meta.env.BASE_URL}src/assets/images/slime_clear_crystal_1794925063233.jpg`,
+      ).slice(0, 300),
       unitPrice: Math.max(0, Number(item.unitPrice) || 0),
       quantity: Math.min(99, Math.max(1, Math.round(Number(item.quantity) || 1))),
     };

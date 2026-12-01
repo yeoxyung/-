@@ -41,9 +41,20 @@ const LEGACY_PATH_MAP: Record<string, string> = {
   '/src/assets/images/guide_care_safety_clean_1794931247842.jpg': guideCareSafetyImg,
 };
 
+export function withBaseUrl(path: string): string {
+  const base = import.meta.env.BASE_URL || '/';
+  const normalizedBase = base.endsWith('/') ? base : `${base}/`;
+  if (path.startsWith(normalizedBase)) return path;
+  return `${normalizedBase}${path.replace(/^\/+/, '')}`;
+}
+
 export function resolveSafeImageSrc(src?: string | null): string {
   if (!src || typeof src !== 'string') return '';
   const trimmed = src.trim();
   if (!trimmed) return '';
-  return LEGACY_PATH_MAP[trimmed] ?? trimmed;
+  if (LEGACY_PATH_MAP[trimmed]) return LEGACY_PATH_MAP[trimmed];
+  if (trimmed.startsWith('/') && !trimmed.startsWith('//')) {
+    return withBaseUrl(trimmed);
+  }
+  return trimmed;
 }
