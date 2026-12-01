@@ -59,6 +59,8 @@ import {
   type DeliveryStatusType,
   type UserProfileRecord,
 } from './firebase';
+import { PRODUCT_IMAGES } from './assets/images';
+import { SafeImage } from './components/SafeImage';
 
 type ProductCategory = 'all' | 'slime' | 'wakppu' | 'set';
 
@@ -258,14 +260,14 @@ const PRODUCTS: Product[] = [
     ],
     gallery: [
       {
-        src: '/src/assets/images/slime_clear_crystal_1794925063233.jpg',
+        src: PRODUCT_IMAGES.slimeClear,
         caption: '맑은 유리알 크리스탈 텍스처',
       },
     ],
     price: 7900,
     shopTitle: '클리어 슬라임 150ml',
     circleImageClass: 'object-[50%_62%] scale-[1.52] group-hover:scale-[1.58]',
-    image: '/src/assets/images/slime_clear_crystal_1794925063233.jpg',
+    image: PRODUCT_IMAGES.slimeClear,
     fallbackGradient: 'from-[#FFF9EB] via-[#F7E6A1] to-[#F6C6AD]',
   },
   {
@@ -297,14 +299,14 @@ const PRODUCTS: Product[] = [
     ],
     gallery: [
       {
-        src: '/src/assets/images/slime_butter_peach_1794922576330.jpg',
+        src: PRODUCT_IMAGES.slimeButter,
         caption: '버터 슬라임 대표 텍스처',
       },
     ],
     price: 8900,
     shopTitle: '버터 슬라임 150ml',
     circleImageClass: 'object-[50%_56%] scale-[1.34] group-hover:scale-[1.4]',
-    image: '/src/assets/images/slime_butter_peach_1794922576330.jpg',
+    image: PRODUCT_IMAGES.slimeButter,
     fallbackGradient: 'from-[#F7E6A1] via-[#F6C6AD] to-[#FFF9EB]',
   },
   {
@@ -336,14 +338,14 @@ const PRODUCTS: Product[] = [
     ],
     gallery: [
       {
-        src: '/src/assets/images/cloud_milk_slime_1794929415059.jpg',
+        src: PRODUCT_IMAGES.slimeCloud,
         caption: '밀크 클라우드 슬라임 텍스처 & 스프링클',
       },
     ],
     price: 9500,
     shopTitle: '밀크 클라우드 슬라임 150ml',
     circleImageClass: 'object-center scale-[1.45] group-hover:scale-[1.52]',
-    image: '/src/assets/images/cloud_milk_slime_1794929415059.jpg',
+    image: PRODUCT_IMAGES.slimeCloud,
     fallbackGradient: 'from-[#FFF9EB] via-[#F7E6A1] to-[#F6C6AD]',
   },
   {
@@ -375,14 +377,14 @@ const PRODUCTS: Product[] = [
     ],
     gallery: [
       {
-        src: '/src/assets/images/peach_sugar_crunch_1794929414699.jpg',
+        src: PRODUCT_IMAGES.slimePeachCrunch,
         caption: '피치 슈가 크런치 비즈 클로즈업',
       },
     ],
     price: 10500,
     shopTitle: '피치 슈가 크런치 150ml',
     circleImageClass: 'object-center scale-[1.48] group-hover:scale-[1.54]',
-    image: '/src/assets/images/peach_sugar_crunch_1794929414699.jpg',
+    image: PRODUCT_IMAGES.slimePeachCrunch,
     fallbackGradient: 'from-[#F6C6AD] via-[#F3D1DC] to-[#FFF9EB]',
   },
   {
@@ -414,22 +416,22 @@ const PRODUCTS: Product[] = [
     ],
     gallery: [
       {
-        src: '/src/assets/images/pastel_wakppu_pair_1794930520433.jpg',
+        src: PRODUCT_IMAGES.wakppuPastel,
         caption: '파스텔 왁뿌볼 실물 구성',
       },
       {
-        src: '/src/assets/images/scene_cozy_desk_clean_1794932444785.jpg',
+        src: PRODUCT_IMAGES.sceneCozyDesk,
         caption: '책상 위 데스크테리어 & 놀이',
       },
       {
-        src: '/src/assets/images/slime_wakppu_set_flatlay_1794930518962.jpg',
+        src: PRODUCT_IMAGES.setBest,
         caption: '전체 컬렉션 컬러 조화',
       },
     ],
     price: 6500,
     shopTitle: '파스텔 왁뿌볼 2개입',
     circleImageClass: 'object-center scale-[1.08] group-hover:scale-[1.15]',
-    image: '/src/assets/images/pastel_wakppu_pair_1794930520433.jpg',
+    image: PRODUCT_IMAGES.wakppuPastel,
     fallbackGradient: 'from-[#F7E6A1] via-[#FFF9EB] to-[#F6C6AD]',
   },
   {
@@ -461,22 +463,22 @@ const PRODUCTS: Product[] = [
     ],
     gallery: [
       {
-        src: '/src/assets/images/strawberry_twotone_wakppu_1795076729300.jpg',
+        src: PRODUCT_IMAGES.wakppuStrawberry,
         caption: '베리요거트 왁뿌볼 2개입 구성',
       },
       {
-        src: '/src/assets/images/pastel_wakppu_pair_1794930520433.jpg',
+        src: PRODUCT_IMAGES.wakppuPastel,
         caption: '멜로우 플레이 왁뿌볼 컬러 시리즈',
       },
       {
-        src: '/src/assets/images/scene_cozy_desk_clean_1794932444785.jpg',
+        src: PRODUCT_IMAGES.sceneCozyDesk,
         caption: '데스크 위 감각 휴식 무드',
       },
     ],
     price: 6900,
     shopTitle: '베리요거트 왁뿌볼 2개입',
     circleImageClass: 'object-center scale-[1.08] group-hover:scale-[1.15]',
-    image: '/src/assets/images/strawberry_twotone_wakppu_1795076729300.jpg',
+    image: PRODUCT_IMAGES.wakppuStrawberry,
     fallbackGradient: 'from-[#F3D1DC] via-[#E5D4F0] to-[#FFF9EB]',
   },
   {
@@ -508,22 +510,22 @@ const PRODUCTS: Product[] = [
     ],
     gallery: [
       {
-        src: '/src/assets/images/mint_wakppu_ball_1794929415440.jpg',
+        src: PRODUCT_IMAGES.wakppuMint,
         caption: '민트 · 피스타치오 투톤 왁뿌볼 구성',
       },
       {
-        src: '/src/assets/images/pastel_wakppu_pair_1794930520433.jpg',
+        src: PRODUCT_IMAGES.wakppuPastel,
         caption: '수제 왁뿌볼 라인업 비교',
       },
       {
-        src: '/src/assets/images/hero_natural_slime_studio_1795075843865.jpg',
+        src: PRODUCT_IMAGES.heroStudio,
         caption: '멜로우 플레이 파스텔 컬러 팔레트',
       },
     ],
     price: 6900,
     shopTitle: '민트버터 왁뿌볼 2개입',
     circleImageClass: 'object-center scale-[1.08] group-hover:scale-[1.15]',
-    image: '/src/assets/images/mint_wakppu_ball_1794929415440.jpg',
+    image: PRODUCT_IMAGES.wakppuMint,
     fallbackGradient: 'from-[#D8EFE5] via-[#FFF9EB] to-[#F7E6A1]',
   },
   {
@@ -555,19 +557,19 @@ const PRODUCTS: Product[] = [
     ],
     gallery: [
       {
-        src: '/src/assets/images/slime_wakppu_set_flatlay_1794930518962.jpg',
+        src: PRODUCT_IMAGES.setBest,
         caption: '베스트 세트 시그니처 구성',
       },
       {
-        src: '/src/assets/images/cloud_milk_slime_1794929415059.jpg',
+        src: PRODUCT_IMAGES.slimeCloud,
         caption: '구성 1 · 밀크 클라우드 슬라임 150ml',
       },
       {
-        src: '/src/assets/images/peach_sugar_crunch_1794929414699.jpg',
+        src: PRODUCT_IMAGES.slimePeachCrunch,
         caption: '구성 2 · 피치 슈가 크런치 150ml',
       },
       {
-        src: '/src/assets/images/strawberry_twotone_wakppu_1795076729300.jpg',
+        src: PRODUCT_IMAGES.wakppuStrawberry,
         caption: '구성 3 · 베리요거트 왁뿌볼 2개입',
       },
     ],
@@ -576,7 +578,7 @@ const PRODUCTS: Product[] = [
     discountRate: '10% 할인',
     shopTitle: '베스트 세트',
     circleImageClass: 'object-[50%_58%] scale-[1.12] group-hover:scale-[1.18]',
-    image: '/src/assets/images/slime_wakppu_set_flatlay_1794930518962.jpg',
+    image: PRODUCT_IMAGES.setBest,
     fallbackGradient: 'from-[#F7E6A1] via-[#F3D1DC] to-[#F6C6AD]',
   },
   {
@@ -608,7 +610,7 @@ const PRODUCTS: Product[] = [
     ],
     gallery: [
       {
-        src: '/src/assets/images/custom_diy_set_flatlay_1795085887790.jpg',
+        src: PRODUCT_IMAGES.setCustomDiy,
         caption: '내 맘대로 세트 (전체 7종 중 3개 선택)',
       },
     ],
@@ -617,7 +619,7 @@ const PRODUCTS: Product[] = [
     discountRate: '5% 할인',
     shopTitle: '내 맘대로 세트',
     circleImageClass: 'object-[50%_54%] scale-[1.06] group-hover:scale-[1.12]',
-    image: '/src/assets/images/custom_diy_set_flatlay_1795085887790.jpg',
+    image: PRODUCT_IMAGES.setCustomDiy,
     fallbackGradient: 'from-[#F3D1DC] via-[#FFF9EB] to-[#D8EFE5]',
   },
 ];
@@ -644,7 +646,7 @@ const CARE_ADDON_PRODUCTS: Product[] = [
     price: 1000,
     shopTitle: '여분 밀폐 보관통',
     circleImageClass: 'object-center',
-    image: '/src/assets/images/guide_care_safety_clean_1794931247842.jpg',
+    image: PRODUCT_IMAGES.guideCareSafety,
     fallbackGradient: 'from-[#D8EFE5] via-[#FFF9EB] to-[#F7E6A1]',
   },
   {
@@ -668,7 +670,7 @@ const CARE_ADDON_PRODUCTS: Product[] = [
     price: 1500,
     shopTitle: '액티베이터 리필 50ml',
     circleImageClass: 'object-center',
-    image: '/src/assets/images/guide_care_safety_clean_1794931247842.jpg',
+    image: PRODUCT_IMAGES.guideCareSafety,
     fallbackGradient: 'from-[#E2F0FA] via-[#FFF9EB] to-[#F7E6A1]',
   },
   {
@@ -692,7 +694,7 @@ const CARE_ADDON_PRODUCTS: Product[] = [
     price: 1500,
     shopTitle: '소프트 글리세린 30ml',
     circleImageClass: 'object-center',
-    image: '/src/assets/images/guide_care_safety_clean_1794931247842.jpg',
+    image: PRODUCT_IMAGES.guideCareSafety,
     fallbackGradient: 'from-[#F6C6AD] via-[#FFF9EB] to-[#F7E6A1]',
   },
 ];
@@ -739,10 +741,11 @@ function CartItemThumbnail({
     );
   }
   return (
-    <img
+    <SafeImage
       src={image}
       alt={alt}
-      referrerPolicy="no-referrer"
+      variant="thumb"
+      fallbackTitle={alt}
       className={`${sizeClass} shrink-0 object-cover border border-[#765B48]/12`}
     />
   );
@@ -1263,26 +1266,18 @@ function ProductImage({
   aspectClass?: string;
   imageClass?: string;
 }) {
-  const [hasError, setHasError] = useState(false);
-
   return (
     <div
       className={`relative mx-auto w-full max-w-[236px] ${aspectClass} overflow-hidden rounded-full bg-gradient-to-br ${fallbackGradient}`}
     >
-      {!hasError ? (
-        <img
-          src={src}
-          alt={alt}
-          referrerPolicy="no-referrer"
-          onError={() => setHasError(true)}
-          className={`h-full w-full object-cover transition-transform duration-300 ${imageClass}`}
-        />
-      ) : (
-        <div className="flex h-full w-full flex-col items-center justify-center gap-2 p-6 text-center text-[#765B48]">
-          <CloudIllustration className="w-20 h-12" />
-          <span className="font-display text-lg">{title}</span>
-        </div>
-      )}
+      <SafeImage
+        src={src}
+        alt={alt}
+        variant="product"
+        fallbackTitle={title}
+        fallbackGradient={fallbackGradient}
+        className={`h-full w-full object-cover transition-transform duration-300 ${imageClass}`}
+      />
     </div>
   );
 }
@@ -1881,6 +1876,7 @@ function WakppuPopPlayground() {
 
     resize();
     window.addEventListener('resize', resize);
+    window.addEventListener('orientationchange', resize);
 
     const step = () => {
       const rect = canvas.getBoundingClientRect();
@@ -2285,6 +2281,7 @@ function WakppuPopPlayground() {
     return () => {
       window.cancelAnimationFrame(rafId);
       window.removeEventListener('resize', resize);
+      window.removeEventListener('orientationchange', resize);
     };
   }, []);
 
@@ -2345,9 +2342,9 @@ function WakppuPopPlayground() {
   }, [activeShell.label, innerCore.label, isBroken, pressCount, targetCount]);
 
   return (
-    <div className="mt-16 rounded-[24px] border border-[#765B48]/18 bg-[#F6C6AD]/25 p-6 sm:p-8 lg:p-10">
+    <div className="mt-16 w-full max-w-full overflow-hidden rounded-[24px] border border-[#765B48]/18 bg-[#F6C6AD]/25 p-5 sm:p-8 lg:p-10">
       <div className="flex flex-col justify-between gap-5 lg:flex-row lg:items-center">
-        <div>
+        <div className="min-w-0">
           <h3 className="font-display text-[clamp(1.5rem,2.5vw,2.05rem)] leading-[1.3] text-[#553F30] break-keep">
             이거 멈추는 법 아는 사람?
           </h3>
@@ -2358,7 +2355,7 @@ function WakppuPopPlayground() {
             type="button"
             onClick={() => setSoundEnabled((prev) => !prev)}
             aria-label={soundEnabled ? '효과음 끄기' : '효과음 켜기'}
-            className="inline-flex min-h-[40px] items-center gap-1.5 rounded-[16px] border border-[#765B48]/20 bg-[#FFF9EB] px-3.5 py-2 text-xs font-medium text-[#553F30] hover:bg-[#F7E6A1] transition-colors whitespace-nowrap cursor-pointer"
+            className="inline-flex min-h-[44px] items-center gap-1.5 rounded-[16px] border border-[#765B48]/20 bg-[#FFF9EB] px-4 py-2 text-sm sm:text-xs font-medium text-[#553F30] hover:bg-[#F7E6A1] transition-colors whitespace-nowrap cursor-pointer"
           >
             {soundEnabled ? (
               <Volume2 className="h-4 w-4" />
@@ -2371,7 +2368,7 @@ function WakppuPopPlayground() {
           <button
             type="button"
             onClick={() => resetBall()}
-            className="inline-flex min-h-[40px] items-center gap-1.5 rounded-[16px] border border-[#765B48]/20 bg-[#FFF9EB] px-3.5 py-2 text-xs font-medium text-[#553F30] hover:bg-[#F7E6A1] transition-colors whitespace-nowrap cursor-pointer"
+            className="inline-flex min-h-[44px] items-center gap-1.5 rounded-[16px] border border-[#765B48]/20 bg-[#FFF9EB] px-4 py-2 text-sm sm:text-xs font-medium text-[#553F30] hover:bg-[#F7E6A1] transition-colors whitespace-nowrap cursor-pointer"
           >
             <RotateCcw className="h-3.5 w-3.5" />
             <span>새 왁뿌볼 꺼내기</span>
@@ -2396,7 +2393,7 @@ function WakppuPopPlayground() {
                   setShellId(item.id);
                   resetBall(item.id);
                 }}
-                className={`inline-flex min-h-[38px] items-center gap-2 rounded-[14px] px-3.5 py-1.5 text-xs font-semibold transition-colors whitespace-nowrap cursor-pointer ${
+                className={`inline-flex min-h-[44px] items-center gap-2 rounded-[14px] px-4 py-2 text-sm sm:text-xs font-semibold transition-colors whitespace-nowrap cursor-pointer ${
                   active
                     ? 'bg-[#765B48] text-[#FFF9EB]'
                     : 'bg-[#FFF9EB] text-[#765B48] border border-[#765B48]/18 hover:bg-[#F7E6A1]/60'
@@ -2413,7 +2410,7 @@ function WakppuPopPlayground() {
           })}
         </div>
 
-        <div className="flex items-center gap-4 text-sm text-[#553F30]">
+        <div className="flex flex-wrap items-center gap-3 sm:gap-4 text-sm text-[#553F30]">
           <span>
             누른 횟수:{' '}
             <strong className="tabular-nums font-bold">{pressCount}회</strong>
@@ -2429,12 +2426,12 @@ function WakppuPopPlayground() {
       </div>
 
       {/* Interactive Wax Crack Canvas Tray */}
-      <div className="relative mt-5 overflow-hidden rounded-[22px] border border-[#765B48]/18 bg-[#FFF9EB]">
-        <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#765B48]/10 px-5 py-3">
-          <span className="text-xs sm:text-sm font-medium text-[#553F30]">
+      <div className="relative mt-5 w-full max-w-full overflow-hidden rounded-[22px] border border-[#765B48]/18 bg-[#FFF9EB]">
+        <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#765B48]/10 px-4 sm:px-5 py-3">
+          <span className="min-w-0 text-sm font-medium text-[#553F30] break-keep">
             {stageLabel}
           </span>
-          <div className="flex items-center gap-2 text-xs text-[#8C705B]">
+          <div className="flex items-center gap-2 text-xs sm:text-sm text-[#8C705B]">
             <span>속 색상:</span>
             {isBroken ? (
               <span className="inline-flex items-center gap-1.5 font-semibold text-[#553F30]">
@@ -2451,27 +2448,27 @@ function WakppuPopPlayground() {
           </div>
         </div>
 
-        <div className="relative h-[300px] sm:h-[340px] w-full select-none">
+        <div className="relative h-[300px] sm:h-[340px] w-full max-w-full select-none overflow-hidden">
           <canvas
             ref={canvasRef}
             onPointerDown={handlePointerDown}
             onPointerMove={handlePointerMove}
             onPointerUp={handlePointerUp}
             onPointerCancel={handlePointerUp}
-            className="h-full w-full touch-none cursor-pointer"
+            className="block h-full w-full max-w-full touch-none cursor-pointer"
           />
 
           {isBroken && (
-            <div className="pointer-events-none absolute bottom-4 left-1/2 -translate-x-1/2 px-4 text-center">
-              <div className="pointer-events-auto inline-flex flex-wrap items-center justify-center gap-3 rounded-[18px] border border-[#765B48]/20 bg-[#FFF9EB]/95 px-5 py-2.5 shadow-sm">
-                <span className="text-xs sm:text-sm font-semibold text-[#553F30]">
+            <div className="pointer-events-none absolute bottom-3 left-1/2 w-[calc(100%-1.5rem)] max-w-lg -translate-x-1/2 px-2 text-center">
+              <div className="pointer-events-auto inline-flex flex-wrap items-center justify-center gap-2.5 rounded-[18px] border border-[#765B48]/20 bg-[#FFF9EB]/95 px-4 py-2.5 shadow-sm">
+                <span className="text-xs sm:text-sm font-semibold text-[#553F30] break-keep">
                   <span className="tabular-nums">{pressCount}번</span> 만에{' '}
                   {innerCore.label} 등장! (말랑한 속살도 눌러보세요)
                 </span>
                 <button
                   type="button"
                   onClick={() => resetBall()}
-                  className="min-h-[34px] rounded-[12px] bg-[#F7E6A1] px-3.5 py-1 text-xs font-semibold text-[#553F30] border border-[#765B48]/25 hover:bg-[#765B48] hover:text-[#FFF9EB] transition-colors whitespace-nowrap cursor-pointer"
+                  className="min-h-[44px] rounded-[12px] bg-[#F7E6A1] px-4 py-2 text-sm sm:text-xs font-semibold text-[#553F30] border border-[#765B48]/25 hover:bg-[#765B48] hover:text-[#FFF9EB] transition-colors whitespace-nowrap cursor-pointer"
                 >
                   새 복불복 도전
                 </button>
@@ -3249,7 +3246,7 @@ export default function App() {
       discountRate: '5% 할인',
       shopTitle: `내 맘대로 세트 (${shortSummary})`,
       circleImageClass: 'object-[50%_54%] scale-[1.06] group-hover:scale-[1.12]',
-      image: '/src/assets/images/custom_diy_set_flatlay_1795085887790.jpg',
+      image: PRODUCT_IMAGES.setCustomDiy,
       fallbackGradient: 'from-[#F3D1DC] via-[#FFF9EB] to-[#D8EFE5]',
     };
   };
@@ -3759,18 +3756,18 @@ export default function App() {
 
 
   return (
-    <div className="min-h-screen bg-[#FFF9EB] text-[#765B48] selection:bg-[#F3D1DC] selection:text-[#553F30]">
+    <div className="min-h-dvh w-full max-w-full overflow-x-clip bg-[#FFF9EB] text-[#765B48] selection:bg-[#F3D1DC] selection:text-[#553F30]">
       {/* Top Bar: Clean Minimal Header */}
-      <header className="sticky top-0 z-40 h-16 border-b border-[#765B48]/12 bg-[#FFF9EB]/95 backdrop-blur-sm">
-        <div className="relative flex h-full w-full items-center justify-between gap-2 sm:gap-6 pl-2 pr-3 sm:pl-3 sm:pr-6 lg:pl-4 lg:pr-8">
-          <div className="flex items-center gap-2 sm:gap-3 shrink-0">
+      <header className="sticky top-0 z-40 h-16 w-full max-w-full border-b border-[#765B48]/12 bg-[#FFF9EB]/95 backdrop-blur-sm">
+        <div className="relative flex h-full w-full max-w-full items-center justify-between gap-2 sm:gap-6 pl-2 pr-2 sm:pl-3 sm:pr-6 lg:pl-4 lg:pr-8">
+          <div className="flex items-center gap-1.5 sm:gap-3 min-w-0 shrink">
             <button
               type="button"
               aria-label={mobileMenuOpen ? '전체 메뉴 닫기' : '전체 메뉴 열기'}
               aria-expanded={mobileMenuOpen}
               aria-controls="mobile-slide-menu"
               onClick={() => setMobileMenuOpen((prev) => !prev)}
-              className="relative inline-flex h-10 w-10 sm:h-11 sm:w-11 items-center justify-center bg-transparent text-[#553F30] hover:text-[#765B48] transition-all duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#765B48] rounded-full"
+              className="relative inline-flex h-11 w-11 min-h-[44px] min-w-[44px] items-center justify-center bg-transparent text-[#553F30] hover:text-[#765B48] transition-all duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#765B48] rounded-full"
             >
               <span className="sr-only">{mobileMenuOpen ? '전체 메뉴 닫기' : '전체 메뉴 열기'}</span>
               <span className="relative flex h-4 w-5 flex-col items-center justify-center">
@@ -3794,19 +3791,19 @@ export default function App() {
 
             <a
               href="#hero"
-              className="font-display text-xl sm:text-2xl tracking-tight text-[#765B48] whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#765B48] rounded-md"
+              className="font-display text-lg sm:text-2xl tracking-tight text-[#765B48] whitespace-nowrap truncate focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#765B48] rounded-md"
             >
               MELLOW PLAY
             </a>
           </div>
 
-          <div className="flex items-center gap-0.5 sm:gap-1 shrink-0">
+          <div className="flex items-center gap-1 sm:gap-1.5 shrink-0">
             <button
               type="button"
               aria-label={`찜한 상품 모아보기 (${wishlistProducts.length})`}
               title={`찜한 상품 (${wishlistProducts.length})`}
               onClick={() => setWishlistOpen(true)}
-              className={`group relative inline-flex h-10 w-10 sm:h-11 sm:w-11 items-center justify-center rounded-full bg-transparent transition-colors duration-200 shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#765B48] ${
+              className={`group relative inline-flex h-11 w-11 min-h-[44px] min-w-[44px] items-center justify-center rounded-full bg-transparent transition-colors duration-200 shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#765B48] ${
                 wishlistOpen || wishlistProducts.length > 0
                   ? 'text-[#B4536F]'
                   : 'text-[#765B48] hover:text-[#B4536F]'
@@ -3831,7 +3828,7 @@ export default function App() {
                 setDrawerTab('cart');
                 setCartOpen(true);
               }}
-              className={`group relative inline-flex h-10 w-10 sm:h-11 sm:w-11 items-center justify-center rounded-full bg-transparent transition-colors duration-200 shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#765B48] ${
+              className={`group relative inline-flex h-11 w-11 min-h-[44px] min-w-[44px] items-center justify-center rounded-full bg-transparent transition-colors duration-200 shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#765B48] ${
                 cartOpen && drawerTab === 'cart'
                   ? 'text-[#553F30]'
                   : 'text-[#765B48] hover:text-[#553F30]'
@@ -3861,7 +3858,7 @@ export default function App() {
                 setDrawerTab('orders');
                 setCartOpen(true);
               }}
-              className={`group relative inline-flex h-10 w-10 sm:h-11 sm:w-11 items-center justify-center rounded-full bg-transparent transition-colors duration-200 shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#765B48] ${
+              className={`group relative inline-flex h-11 w-11 min-h-[44px] min-w-[44px] items-center justify-center rounded-full bg-transparent transition-colors duration-200 shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#765B48] ${
                 cartOpen && drawerTab === 'orders'
                   ? 'text-[#553F30]'
                   : 'text-[#765B48] hover:text-[#553F30]'
@@ -3887,15 +3884,15 @@ export default function App() {
                 setAuthError(null);
                 setAuthModalOpen(true);
               }}
-              className="group relative inline-flex h-10 w-10 sm:h-11 sm:w-11 items-center justify-center rounded-full bg-transparent text-[#765B48] hover:text-[#553F30] transition-colors duration-200 shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#765B48]"
+              className="group relative inline-flex h-11 w-11 min-h-[44px] min-w-[44px] items-center justify-center rounded-full bg-transparent text-[#765B48] hover:text-[#553F30] transition-colors duration-200 shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#765B48]"
             >
               {user ? (
                 user.photoURL ? (
-                  <img
+                  <SafeImage
                     src={user.photoURL}
                     alt={userProfile?.displayName || user.displayName || '회원 프로필'}
-                    referrerPolicy="no-referrer"
-                    className="h-6 w-6 sm:h-7 sm:w-7 rounded-full object-cover transition-transform duration-200 group-hover:scale-110"
+                    variant="avatar"
+                    className="h-7 w-7 rounded-full object-cover transition-transform duration-200 group-hover:scale-110"
                   />
                 ) : (
                   <UserIcon className="h-[20px] w-[20px] shrink-0 transition-transform duration-200 group-hover:scale-110" />
@@ -3949,7 +3946,7 @@ export default function App() {
                 type="button"
                 aria-label="전체 메뉴 닫기"
                 onClick={() => setMobileMenuOpen(false)}
-                className="inline-flex h-10 w-10 items-center justify-center rounded-full bg-transparent text-[#553F30] hover:text-[#765B48] transition-colors cursor-pointer"
+                className="inline-flex h-11 w-11 min-h-[44px] min-w-[44px] items-center justify-center rounded-full bg-transparent text-[#553F30] hover:text-[#765B48] transition-colors cursor-pointer"
               >
                 <X className="h-5 w-5" />
               </button>
@@ -3965,14 +3962,14 @@ export default function App() {
                     setAuthError(null);
                     setAuthModalOpen(true);
                   }}
-                  className="flex w-full items-center justify-between gap-3 rounded-[20px] border border-[#765B48]/18 bg-[#FFF9EB]/95 px-4 py-3 text-left shadow-xs hover:bg-white transition-colors cursor-pointer"
+                  className="flex w-full min-h-[48px] items-center justify-between gap-3 rounded-[20px] border border-[#765B48]/18 bg-[#FFF9EB]/95 px-4 py-3 text-left shadow-xs hover:bg-white transition-colors cursor-pointer"
                 >
                   <div className="flex items-center gap-3 min-w-0">
                     {user.photoURL ? (
-                      <img
+                      <SafeImage
                         src={user.photoURL}
                         alt={userProfile?.displayName || user.displayName || '회원'}
-                        referrerPolicy="no-referrer"
+                        variant="avatar"
                         className="h-9 w-9 shrink-0 rounded-full object-cover border border-[#765B48]/20"
                       />
                     ) : (
@@ -4091,7 +4088,7 @@ export default function App() {
                     </button>
 
                     {hamburgerProductOpen && (
-                      <div className="grid grid-cols-2 gap-1.5 px-3 pb-3 pt-1">
+                      <div className="grid grid-cols-2 gap-2 px-3 pb-3 pt-1">
                         {subCategories.map((sub) => {
                           const active = selectedCategory === sub.cat;
                           return (
@@ -4099,7 +4096,7 @@ export default function App() {
                               key={sub.cat}
                               type="button"
                               onClick={() => handleSelectCategoryFromMenu(sub.cat)}
-                              className={`flex min-h-[38px] items-center justify-between rounded-[14px] border px-3 py-1.5 text-xs font-semibold transition-all active:scale-[0.97] cursor-pointer ${
+                              className={`flex min-h-[44px] items-center justify-between rounded-[14px] border px-3 py-2 text-xs font-semibold transition-all active:scale-[0.97] cursor-pointer ${
                                 active
                                   ? 'border-[#765B48] bg-[#765B48] text-[#FFF9EB] shadow-xs'
                                   : 'border-[#765B48]/16 bg-[#FFF9EB] text-[#553F30] hover:bg-[#F7E6A1]'
@@ -4213,33 +4210,35 @@ export default function App() {
         <div
           role="status"
           aria-live="polite"
-          className="fixed bottom-6 right-4 sm:right-6 z-[80] flex items-center gap-3 rounded-[20px] border border-[#765B48]/20 bg-[#765B48] px-5 py-3.5 text-sm font-medium text-[#FFF9EB] shadow-lg"
+          className="fixed bottom-5 left-4 right-4 sm:left-auto sm:right-6 z-[80] mx-auto flex max-w-md items-center justify-between gap-3 rounded-[20px] border border-[#765B48]/20 bg-[#765B48] px-4 py-3 text-sm font-medium text-[#FFF9EB] shadow-lg"
         >
-          <CheckCircle2 className="h-4 w-4 shrink-0 text-[#F7E6A1]" />
-          <span>{toastMessage}</span>
+          <div className="flex items-center gap-2.5 min-w-0">
+            <CheckCircle2 className="h-4 w-4 shrink-0 text-[#F7E6A1]" />
+            <span className="break-keep">{toastMessage}</span>
+          </div>
           <button
             type="button"
             onClick={() => {
               setDrawerTab('cart');
               setCartOpen(true);
             }}
-            className="ml-1 underline underline-offset-2 text-[#F7E6A1] whitespace-nowrap cursor-pointer"
+            className="min-h-[36px] shrink-0 px-2 underline underline-offset-2 text-[#F7E6A1] whitespace-nowrap cursor-pointer"
           >
             보기
           </button>
         </div>
       )}
 
-      <main>
+      <main className="w-full max-w-full overflow-x-hidden">
         {/* SECTION 01: HERO (Butter Yellow #F7E6A1) */}
         <section
           id="hero"
-          className="relative overflow-hidden bg-[#F7E6A1] border-b border-[#765B48]/12"
+          className="relative w-full max-w-full overflow-x-hidden bg-[#F7E6A1] border-b border-[#765B48]/12"
         >
-          <div className="mx-auto max-w-[1200px] px-4 py-14 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
+          <div className="mx-auto w-full max-w-[1200px] px-4 py-12 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
             <div className="grid grid-cols-1 items-stretch gap-10 lg:grid-cols-12 lg:gap-12">
-              <div className="relative z-10 flex flex-col justify-center lg:col-span-6">
-                <div className="mb-5 flex items-center gap-2 text-sm font-medium text-[#765B48]">
+              <div className="relative z-10 flex min-w-0 flex-col justify-center lg:col-span-6">
+                <div className="mb-5 flex flex-wrap items-center gap-2 text-sm font-medium text-[#765B48]">
                   <span>MELLOW PLAY</span>
                   <span aria-hidden="true">·</span>
                   <span>슬라임 &amp; 왁뿌볼 전문샵</span>
@@ -4267,7 +4266,7 @@ export default function App() {
                   </button>
                 </div>
 
-                <div className="mt-10 flex flex-wrap items-center gap-x-6 gap-y-2 border-t border-[#765B48]/15 pt-6 text-sm text-[#553F30]/85">
+                <div className="mt-10 flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-[#765B48]/15 pt-6 text-sm text-[#553F30]/85">
                   <span>KC 안전확인 인증 완료</span>
                   <span aria-hidden="true">·</span>
                   <span>핸드메이드</span>
@@ -4276,18 +4275,21 @@ export default function App() {
                 </div>
               </div>
 
-              <div className="relative lg:col-span-6">
+              <div className="relative min-w-0 lg:col-span-6">
                 {/* Decorative cute SVG elements */}
                 <CloudIllustration className="animate-float-slow pointer-events-none absolute -top-6 -left-5 z-20 hidden w-24 sm:block" />
-                <HeartIllustration className="pointer-events-none absolute -bottom-4 -left-3 z-20 w-10 -rotate-12" />
-                <StarIllustration className="pointer-events-none absolute -top-4 right-6 z-20 w-10 rotate-12" />
+                <HeartIllustration className="pointer-events-none absolute -bottom-3 left-2 sm:-bottom-4 sm:-left-3 z-20 w-9 sm:w-10 -rotate-12" />
+                <StarIllustration className="pointer-events-none absolute -top-3 right-3 sm:-top-4 sm:right-6 z-20 w-9 sm:w-10 rotate-12" />
 
-                <div className="h-full overflow-hidden rounded-[24px] border-2 border-[#765B48]/18 bg-[#FFF9EB] p-3 shadow-sm">
-                  <div className="relative h-full min-h-[300px] overflow-hidden rounded-[18px]">
-                    <img
-                      src="/src/assets/images/hero_natural_slime_studio_1795075843865.jpg"
+                <div className="h-full w-full overflow-hidden rounded-[24px] border-2 border-[#765B48]/18 bg-[#FFF9EB] p-3 shadow-sm">
+                  <div className="relative h-full min-h-[260px] sm:min-h-[300px] w-full overflow-hidden rounded-[18px]">
+                    <SafeImage
+                      src={PRODUCT_IMAGES.heroStudio}
                       alt="버터 옐로우와 소프트 피치 슬라임, 왁뿌볼이 담긴 멜로우 플레이 대표 제품 사진"
-                      referrerPolicy="no-referrer"
+                      variant="hero"
+                      loading="eager"
+                      fallbackTitle="MELLOW PLAY 슬라임 & 왁뿌볼"
+                      fallbackGradient="from-[#F7E6A1] via-[#FFF9EB] to-[#F6C6AD]"
                       className="h-full w-full object-cover"
                     />
                   </div>
@@ -4298,10 +4300,10 @@ export default function App() {
         </section>
 
         {/* SECTION 02: PROBLEM (Cream White #FFF9EB) */}
-        <section id="problem" className="bg-[#FFF9EB] py-16 sm:py-24">
-          <div className="mx-auto max-w-[1200px] px-4 sm:px-6 lg:px-8">
+        <section id="problem" className="w-full max-w-full overflow-x-hidden bg-[#FFF9EB] py-16 sm:py-24">
+          <div className="mx-auto w-full max-w-[1200px] px-4 sm:px-6 lg:px-8">
             <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-14">
-              <div className="lg:col-span-5">
+              <div className="min-w-0 lg:col-span-5">
                 <div className="mb-3 flex items-center gap-2 text-xs font-semibold text-[#8C705B]">
                   <span>01</span>
                   <span aria-hidden="true">/</span>
@@ -4320,15 +4322,15 @@ export default function App() {
                 </p>
               </div>
 
-              <div className="lg:col-span-7">
-                <div className="rounded-[24px] border border-[#765B48]/15 bg-[#F6C6AD]/25 p-6 sm:p-8">
+              <div className="min-w-0 lg:col-span-7">
+                <div className="w-full max-w-full rounded-[24px] border border-[#765B48]/15 bg-[#F6C6AD]/25 p-5 sm:p-8">
                   <div>
                     <h3 className="font-display text-xl text-[#553F30]">
                       지금 내 기분에 맞는 촉감 찾기
                     </h3>
                   </div>
 
-                  <div className="mt-5 flex flex-wrap gap-2" role="tablist" aria-label="상황별 촉감 추천">
+                  <div className="mt-5 flex flex-wrap gap-2.5" role="tablist" aria-label="상황별 촉감 추천">
                     {MOOD_OPTIONS.map((mood) => {
                       const isActive = mood.id === selectedMoodId;
                       return (
@@ -4338,7 +4340,7 @@ export default function App() {
                           role="tab"
                           aria-selected={isActive}
                           onClick={() => setSelectedMoodId(mood.id)}
-                          className={`min-h-[42px] rounded-[16px] px-4 py-2 text-sm font-medium transition-colors duration-200 cursor-pointer ${
+                          className={`min-h-[44px] rounded-[16px] px-4 py-2.5 text-sm font-medium text-left transition-colors duration-200 cursor-pointer ${
                             isActive
                               ? 'bg-[#765B48] text-[#FFF9EB]'
                               : 'bg-[#FFF9EB] text-[#765B48] border border-[#765B48]/15 hover:bg-[#F7E6A1]/60'
@@ -4358,7 +4360,7 @@ export default function App() {
                       {activeMood.detail}
                     </p>
                     <div className="mt-5 flex flex-wrap items-center justify-between gap-4 border-t border-[#765B48]/12 pt-4">
-                      <div>
+                      <div className="min-w-0">
                         <span className="block text-xs text-[#8C705B]">추천 제품</span>
                         <span className="font-semibold text-[#553F30]">
                           {activeMood.recommendedLabel}
@@ -4367,7 +4369,7 @@ export default function App() {
                       <button
                         type="button"
                         onClick={() => jumpToCollectionCategory(activeMood.recommendedCategory)}
-                        className="min-h-[40px] rounded-[16px] bg-[#F7E6A1] px-4 py-2 text-sm font-semibold text-[#553F30] border border-[#765B48]/20 hover:bg-[#765B48] hover:text-[#FFF9EB] transition-colors duration-200 whitespace-nowrap cursor-pointer"
+                        className="min-h-[44px] rounded-[16px] bg-[#F7E6A1] px-5 py-2.5 text-sm font-semibold text-[#553F30] border border-[#765B48]/20 hover:bg-[#765B48] hover:text-[#FFF9EB] transition-colors duration-200 whitespace-nowrap cursor-pointer"
                       >
                         보러 가기
                       </button>
@@ -4382,9 +4384,9 @@ export default function App() {
         {/* SECTION 03: FEATURES & COLLECTION */}
         <section
           id="features"
-          className="border-y border-[#765B48]/10 bg-[#FFF9EB] py-16 sm:py-24"
+          className="w-full max-w-full overflow-x-hidden border-y border-[#765B48]/10 bg-[#FFF9EB] py-16 sm:py-24"
         >
-          <div className="mx-auto max-w-[1200px] px-4 sm:px-6 lg:px-8">
+          <div className="mx-auto w-full max-w-[1200px] px-4 sm:px-6 lg:px-8">
             <div className="mx-auto max-w-2xl text-center">
               <div className="mb-2 text-xs font-semibold text-[#8C705B]">
                 MELLOW PLAY만의 3가지 약속
@@ -4399,7 +4401,7 @@ export default function App() {
 
             {/* 3 Feature Cards Grid with Hover Elevation */}
             <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-3 md:gap-8">
-              <article className="group rounded-[24px] border border-[#765B48]/15 bg-[#F7E6A1]/45 p-7 transition-all duration-200 hover:-translate-y-2 hover:shadow-md">
+              <article className="group min-w-0 rounded-[24px] border border-[#765B48]/15 bg-[#F7E6A1]/45 p-6 sm:p-7 transition-all duration-200 hover:-translate-y-2 hover:shadow-md">
                 <div className="mb-5 flex items-center justify-between">
                   <FeatureIllustration type="soft" />
                   <span className="font-display text-lg text-[#765B48]/70 tabular-nums">01</span>
@@ -4410,7 +4412,7 @@ export default function App() {
                 </p>
               </article>
 
-              <article className="group rounded-[24px] border border-[#765B48]/15 bg-[#F6C6AD]/45 p-7 transition-all duration-200 hover:-translate-y-2 hover:shadow-md">
+              <article className="group min-w-0 rounded-[24px] border border-[#765B48]/15 bg-[#F6C6AD]/45 p-6 sm:p-7 transition-all duration-200 hover:-translate-y-2 hover:shadow-md">
                 <div className="mb-5 flex items-center justify-between">
                   <FeatureIllustration type="color" />
                   <span className="font-display text-lg text-[#765B48]/70 tabular-nums">02</span>
@@ -4421,7 +4423,7 @@ export default function App() {
                 </p>
               </article>
 
-              <article className="group rounded-[24px] border border-[#765B48]/15 bg-[#F3D1DC]/55 p-7 transition-all duration-200 hover:-translate-y-2 hover:shadow-md">
+              <article className="group min-w-0 rounded-[24px] border border-[#765B48]/15 bg-[#F3D1DC]/55 p-6 sm:p-7 transition-all duration-200 hover:-translate-y-2 hover:shadow-md">
                 <div className="mb-5 flex items-center justify-between">
                   <FeatureIllustration type="play" />
                   <span className="font-display text-lg text-[#765B48]/70 tabular-nums">03</span>
@@ -4438,7 +4440,7 @@ export default function App() {
               {/* Quick-Jump Category Navigation */}
               <div className="flex justify-center">
                 <div
-                  className="inline-flex flex-wrap items-center justify-center gap-1.5 rounded-[20px] border border-[#765B48]/15 bg-[#F7E6A1]/40 p-1.5"
+                  className="inline-flex max-w-full flex-wrap items-center justify-center gap-2 rounded-[20px] border border-[#765B48]/15 bg-[#F7E6A1]/40 p-2"
                   role="navigation"
                   aria-label="제품 카테고리 바로가기"
                 >
@@ -4456,7 +4458,7 @@ export default function App() {
                         onClick={() =>
                           jumpToCollectionCategory(tab.key as ProductCategory)
                         }
-                        className={`min-h-[40px] rounded-[15px] px-4 sm:px-5 py-2 text-sm font-semibold transition-all duration-150 whitespace-nowrap cursor-pointer ${
+                        className={`min-h-[44px] rounded-[15px] px-4 sm:px-5 py-2.5 text-sm font-semibold transition-all duration-150 whitespace-nowrap cursor-pointer ${
                           active
                             ? 'bg-[#765B48] text-[#FFF9EB] shadow-xs'
                             : 'text-[#765B48] hover:bg-[#FFF9EB]/70 hover:text-[#553F30]'
@@ -4613,10 +4615,10 @@ export default function App() {
 
 
         {/* SECTION 05: REVIEW & TRUST */}
-        <section id="review" className="bg-[#FFF9EB] py-16 sm:py-24 overflow-hidden">
-          <div className="mx-auto max-w-[1200px] px-4 sm:px-6 lg:px-8">
+        <section id="review" className="w-full max-w-full overflow-x-hidden bg-[#FFF9EB] py-16 sm:py-24">
+          <div className="mx-auto w-full max-w-[1200px] px-4 sm:px-6 lg:px-8">
             <div className="text-center">
-              <div className="text-xs sm:text-sm font-medium text-[#8C705B]">
+              <div className="text-sm font-medium text-[#8C705B]">
                 실제 구매 고객님들의 말랑한 후기{' '}
                 <span aria-hidden="true">·</span> 평균{' '}
                 <strong className="tabular-nums font-semibold text-[#553F30]">
@@ -4632,15 +4634,15 @@ export default function App() {
           </div>
 
           {/* Continuous Right-to-Left Auto-Scrolling Review Marquee */}
-          <div className="review-marquee-viewport relative mt-10 w-full py-3">
+          <div className="review-marquee-viewport relative mt-10 w-full max-w-full py-3">
             {/* Soft Left & Right Edge Fades */}
             <div
               aria-hidden="true"
-              className="pointer-events-none absolute inset-y-0 left-0 z-10 w-10 sm:w-24 lg:w-36 bg-gradient-to-r from-[#FFF9EB] via-[#FFF9EB]/75 to-transparent"
+              className="pointer-events-none absolute inset-y-0 left-0 z-10 w-8 sm:w-24 lg:w-36 bg-gradient-to-r from-[#FFF9EB] via-[#FFF9EB]/75 to-transparent"
             />
             <div
               aria-hidden="true"
-              className="pointer-events-none absolute inset-y-0 right-0 z-10 w-10 sm:w-24 lg:w-36 bg-gradient-to-l from-[#FFF9EB] via-[#FFF9EB]/75 to-transparent"
+              className="pointer-events-none absolute inset-y-0 right-0 z-10 w-8 sm:w-24 lg:w-36 bg-gradient-to-l from-[#FFF9EB] via-[#FFF9EB]/75 to-transparent"
             />
 
             <div className="review-marquee-track">
@@ -4656,7 +4658,7 @@ export default function App() {
                     return (
                       <article
                         key={`${loopIndex}-${review.id}`}
-                        className="group flex w-[252px] sm:w-[272px] shrink-0 flex-col overflow-hidden rounded-[18px] border border-[#765B48]/14 bg-white shadow-xs transition-all duration-200 hover:-translate-y-1.5 hover:border-[#765B48]/28 hover:shadow-lg"
+                        className="group flex w-[240px] sm:w-[272px] shrink-0 flex-col overflow-hidden rounded-[18px] border border-[#765B48]/14 bg-white shadow-xs transition-all duration-200 hover:-translate-y-1.5 hover:border-[#765B48]/28 hover:shadow-lg"
                       >
                         <button
                           type="button"
@@ -4665,11 +4667,12 @@ export default function App() {
                           className="flex h-full w-full flex-col text-left cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-[#765B48]"
                         >
                           <div className="relative aspect-square w-full overflow-hidden bg-[#FFF9EB]">
-                            <img
+                            <SafeImage
                               src={matchedProduct.image}
                               alt={`${review.product} 고객 후기`}
-                              loading="lazy"
-                              referrerPolicy="no-referrer"
+                              variant="product"
+                              fallbackTitle={matchedProduct.name}
+                              fallbackGradient={matchedProduct.fallbackGradient}
                               className="h-full w-full object-cover transition-transform duration-300 ease-out group-hover:scale-[1.04]"
                             />
                           </div>
@@ -4679,7 +4682,7 @@ export default function App() {
                               <h3 className="font-sans text-[15px] font-semibold leading-snug text-[#553F30] truncate">
                                 {headline}
                               </h3>
-                              <p className="mt-1.5 text-[13.5px] leading-[1.6] text-[#765B48] line-clamp-2 break-keep">
+                              <p className="mt-1.5 text-[14px] leading-[1.6] text-[#765B48] line-clamp-2 break-keep">
                                 {review.quote}
                               </p>
                               <div
@@ -4697,11 +4700,12 @@ export default function App() {
 
                             <div className="mt-3.5 flex items-center gap-2.5 border-t border-[#765B48]/10 pt-3">
                               <div className="h-8 w-8 shrink-0 overflow-hidden rounded-[8px] border border-[#765B48]/12 bg-[#FFF9EB]">
-                                <img
+                                <SafeImage
                                   src={matchedProduct.image}
                                   alt={matchedProduct.name}
-                                  loading="lazy"
-                                  referrerPolicy="no-referrer"
+                                  variant="thumb"
+                                  fallbackTitle={matchedProduct.name}
+                                  fallbackGradient={matchedProduct.fallbackGradient}
                                   className="h-full w-full object-cover"
                                 />
                               </div>
@@ -4930,18 +4934,18 @@ export default function App() {
         {/* SECTION 06: FREQUENTLY ASKED QUESTIONS (FAQ ACCORDION) */}
         <section
           id="faq"
-          className="border-t border-[#765B48]/12 bg-[#FFF9EB] py-16 sm:py-22"
+          className="w-full max-w-full overflow-x-hidden border-t border-[#765B48]/12 bg-[#FFF9EB] py-16 sm:py-22"
         >
-          <div className="mx-auto max-w-[1200px] px-4 sm:px-6 lg:px-8">
+          <div className="mx-auto w-full max-w-[1200px] px-4 sm:px-6 lg:px-8">
             <div className="flex flex-col justify-between gap-5 md:flex-row md:items-end">
-              <div>
+              <div className="min-w-0">
                 <div className="text-xs font-semibold text-[#8C705B]">
                   자주 묻는 질문
                 </div>
                 <h2 className="mt-1 font-display text-[clamp(1.75rem,3vw,2.4rem)] text-[#553F30] [text-wrap:balance]">
                   슬라임 · 왁뿌볼 관리와 배송, 궁금한 점을 모았어요
                 </h2>
-                <p className="mt-2 text-sm text-[#765B48] break-keep">
+                <p className="mt-2 text-sm sm:text-base text-[#765B48] break-keep">
                   녹았을 때 대처법부터 액티베이터 사용법, 왁뿌볼 보관 및 파손 교환까지 클릭해서 바로 확인해 보세요.
                 </p>
               </div>
@@ -4950,7 +4954,7 @@ export default function App() {
               <div
                 role="tablist"
                 aria-label="자주 묻는 질문 분류"
-                className="flex flex-wrap items-center gap-1.5 rounded-[16px] border border-[#765B48]/14 bg-[#F7E6A1]/35 p-1 self-start md:self-auto"
+                className="flex max-w-full flex-wrap items-center gap-2 rounded-[16px] border border-[#765B48]/14 bg-[#F7E6A1]/35 p-1.5 self-start md:self-auto"
               >
                 {(
                   [
@@ -4973,7 +4977,7 @@ export default function App() {
                           setOpenFaqId(nextList[0].id);
                         }
                       }}
-                      className={`min-h-[36px] whitespace-nowrap shrink-0 rounded-[12px] px-3.5 py-1.5 text-xs font-semibold transition-colors duration-150 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#765B48] ${
+                      className={`min-h-[44px] whitespace-nowrap shrink-0 rounded-[12px] px-4 py-2 text-sm sm:text-xs font-semibold transition-colors duration-150 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#765B48] ${
                         active
                           ? 'bg-[#765B48] text-[#FFF9EB]'
                           : 'text-[#765B48] hover:text-[#553F30] hover:bg-[#FFF9EB]/70'
@@ -5062,9 +5066,9 @@ export default function App() {
         {/* SECTION 07: INFORMATION & FOOTER */}
         <section
           id="information"
-          className="border-t border-[#765B48]/15 bg-[#F7E6A1]/22 pt-14 pb-10"
+          className="w-full max-w-full overflow-x-hidden border-t border-[#765B48]/15 bg-[#F7E6A1]/22 pt-14 pb-10"
         >
-          <div className="mx-auto max-w-[1200px] px-4 sm:px-6 lg:px-8">
+          <div className="mx-auto w-full max-w-[1200px] px-4 sm:px-6 lg:px-8">
             <div className="mb-8">
               <span className="text-xs font-semibold text-[#8C705B]">안내사항</span>
               <h2 className="mt-1 font-display text-2xl text-[#553F30]">
@@ -5075,10 +5079,10 @@ export default function App() {
             {/* Interactive Slime Emergency Care Guide + Parent-Trusted KC Safety Panel */}
             <div className="mb-8 grid grid-cols-1 gap-6 lg:grid-cols-12">
               {/* 1) Melted vs Hard Slime Emergency Care Guide */}
-              <div className="rounded-[24px] border border-[#765B48]/15 bg-[#FFF9EB] p-6 sm:p-7 lg:col-span-7">
+              <div className="min-w-0 rounded-[24px] border border-[#765B48]/15 bg-[#FFF9EB] p-5 sm:p-7 lg:col-span-7">
                 <div className="flex flex-wrap items-center justify-between gap-3">
-                  <div>
-                    <span className="text-[11px] font-semibold text-[#8C705B]">
+                  <div className="min-w-0">
+                    <span className="text-xs font-semibold text-[#8C705B]">
                       계절·온도별 1분 되살리기
                     </span>
                     <h3 className="mt-0.5 font-display text-xl text-[#553F30]">
@@ -5089,20 +5093,20 @@ export default function App() {
                   <div
                     role="tablist"
                     aria-label="슬라임 상태별 해결 방법"
-                    className="inline-flex items-center gap-1 rounded-[14px] border border-[#765B48]/15 bg-[#F7E6A1]/35 p-1"
+                    className="inline-flex max-w-full flex-wrap items-center gap-2 rounded-[14px] border border-[#765B48]/15 bg-[#F7E6A1]/35 p-1.5"
                   >
                     <button
                       type="button"
                       role="tab"
                       aria-selected={slimeCareMode === 'melted'}
                       onClick={() => setSlimeCareMode('melted')}
-                      className={`inline-flex items-center gap-1.5 rounded-[11px] px-3 py-1.5 text-xs font-semibold transition-colors cursor-pointer ${
+                      className={`inline-flex min-h-[44px] items-center gap-1.5 rounded-[11px] px-4 py-2 text-sm sm:text-xs font-semibold transition-colors cursor-pointer ${
                         slimeCareMode === 'melted'
                           ? 'bg-[#765B48] text-[#FFF9EB] shadow-xs'
                           : 'text-[#765B48] hover:text-[#553F30]'
                       }`}
                     >
-                      <Sun className="h-3.5 w-3.5" />
+                      <Sun className="h-4 w-4" />
                       <span>녹았을 때</span>
                     </button>
                     <button
@@ -5110,13 +5114,13 @@ export default function App() {
                       role="tab"
                       aria-selected={slimeCareMode === 'hard'}
                       onClick={() => setSlimeCareMode('hard')}
-                      className={`inline-flex items-center gap-1.5 rounded-[11px] px-3 py-1.5 text-xs font-semibold transition-colors cursor-pointer ${
+                      className={`inline-flex min-h-[44px] items-center gap-1.5 rounded-[11px] px-4 py-2 text-sm sm:text-xs font-semibold transition-colors cursor-pointer ${
                         slimeCareMode === 'hard'
                           ? 'bg-[#765B48] text-[#FFF9EB] shadow-xs'
                           : 'text-[#765B48] hover:text-[#553F30]'
                       }`}
                     >
-                      <Snowflake className="h-3.5 w-3.5" />
+                      <Snowflake className="h-4 w-4" />
                       <span>딱딱할 때</span>
                     </button>
                   </div>
@@ -5124,7 +5128,7 @@ export default function App() {
 
                 {slimeCareMode === 'melted' ? (
                   <div className="mt-5 space-y-4">
-                    <p className="rounded-[14px] bg-[#F6C6AD]/25 px-4 py-2.5 text-xs sm:text-sm leading-[1.6] text-[#553F30] break-keep">
+                    <p className="rounded-[14px] bg-[#F6C6AD]/25 px-4 py-3 text-sm leading-[1.65] text-[#553F30] break-keep">
                       <strong className="font-semibold">슬라임이 녹았을 때 (끈적거릴 때):</strong>{' '}
                       여름철이나 실내 열기로 묽어졌다면 찬물로 손을 깨끗이 씻은 뒤, 동봉된 전용 액티베이터를 1~2방울씩 나눠 넣으며 천천히 반죽해 주세요. 서늘한 곳에 10분 정도 두면 다시 쫀쫀해집니다.
                     </p>
@@ -5134,7 +5138,7 @@ export default function App() {
                         <div className="mt-1 text-sm font-semibold text-[#553F30]">
                           찬물로 손 세척
                         </div>
-                        <p className="mt-1 text-xs leading-[1.6] text-[#765B48] break-keep">
+                        <p className="mt-1 text-sm sm:text-xs leading-[1.6] text-[#765B48] break-keep">
                           찬물로 손을 깨끗이 씻어 손 온도를 낮춰주면 끈적임이 크게 줄어듭니다.
                         </p>
                       </li>
@@ -5143,7 +5147,7 @@ export default function App() {
                         <div className="mt-1 text-sm font-semibold text-[#553F30]">
                           액티베이터 1~2방울
                         </div>
-                        <p className="mt-1 text-xs leading-[1.6] text-[#765B48] break-keep">
+                        <p className="mt-1 text-sm sm:text-xs leading-[1.6] text-[#765B48] break-keep">
                           동봉된 전용 액티베이터를 1~2방울씩 나눠 넣으며 천천히 반죽해 주세요.
                         </p>
                       </li>
@@ -5152,13 +5156,13 @@ export default function App() {
                         <div className="mt-1 text-sm font-semibold text-[#553F30]">
                           서늘한 곳 10분 휴식
                         </div>
-                        <p className="mt-1 text-xs leading-[1.6] text-[#765B48] break-keep">
+                        <p className="mt-1 text-sm sm:text-xs leading-[1.6] text-[#765B48] break-keep">
                           서늘한 곳에 10분 정도 두면 다시 쫀쫀해집니다.
                         </p>
                       </li>
                     </ol>
-                    <div className="flex flex-wrap items-center justify-between gap-2 border-t border-[#765B48]/10 pt-3.5">
-                      <span className="text-xs text-[#8C705B]">
+                    <div className="flex flex-wrap items-center justify-between gap-3 border-t border-[#765B48]/10 pt-3.5">
+                      <span className="text-xs sm:text-sm text-[#8C705B] break-keep">
                         동봉된 기본 액티베이터 외에 넉넉한 리필이 필요하신가요?
                       </span>
                       <button
@@ -5169,16 +5173,16 @@ export default function App() {
                           );
                           if (activator) handleAddToCart(activator, false);
                         }}
-                        className="inline-flex min-h-[34px] items-center gap-1.5 rounded-[12px] border border-[#765B48]/20 bg-[#F7E6A1]/65 px-3 py-1.5 text-xs font-semibold text-[#553F30] hover:bg-[#765B48] hover:text-[#FFF9EB] transition-colors cursor-pointer whitespace-nowrap"
+                        className="inline-flex min-h-[44px] items-center gap-1.5 rounded-[12px] border border-[#765B48]/20 bg-[#F7E6A1]/65 px-4 py-2 text-sm sm:text-xs font-semibold text-[#553F30] hover:bg-[#765B48] hover:text-[#FFF9EB] transition-colors cursor-pointer whitespace-nowrap"
                       >
-                        <Droplets className="h-3.5 w-3.5" />
+                        <Droplets className="h-4 w-4" />
                         <span>액티베이터 리필 담기 (1,500원)</span>
                       </button>
                     </div>
                   </div>
                 ) : (
                   <div className="mt-5 space-y-4">
-                    <p className="rounded-[14px] bg-[#E6F3FA]/75 px-4 py-2.5 text-xs sm:text-sm leading-[1.6] text-[#553F30] break-keep">
+                    <p className="rounded-[14px] bg-[#E6F3FA]/75 px-4 py-3 text-sm leading-[1.65] text-[#553F30] break-keep">
                       <strong className="font-semibold">슬라임이 딱딱할 때 (끊어질 때):</strong>{' '}
                       겨울철 낮은 기온으로 굳었다면 뚜껑을 닫은 채 실온에서 30분 정도 자연 해동한 뒤 따뜻한 손으로 천천히 주물러 주세요. 그래도 뻑뻑하다면 글리세린을 1~2방울씩 섞어주면 금방 말랑해집니다.
                     </p>
@@ -5188,7 +5192,7 @@ export default function App() {
                         <div className="mt-1 text-sm font-semibold text-[#553F30]">
                           실온 30분 자연 해동
                         </div>
-                        <p className="mt-1 text-xs leading-[1.6] text-[#765B48] break-keep">
+                        <p className="mt-1 text-sm sm:text-xs leading-[1.6] text-[#765B48] break-keep">
                           뚜껑을 닫은 채 실온에서 30분 정도 자연 해동해 주세요.
                         </p>
                       </li>
@@ -5197,7 +5201,7 @@ export default function App() {
                         <div className="mt-1 text-sm font-semibold text-[#553F30]">
                           따뜻한 손으로 반죽
                         </div>
-                        <p className="mt-1 text-xs leading-[1.6] text-[#765B48] break-keep">
+                        <p className="mt-1 text-sm sm:text-xs leading-[1.6] text-[#765B48] break-keep">
                           해동 후 따뜻한 손으로 천천히 주물러 주세요.
                         </p>
                       </li>
@@ -5206,13 +5210,13 @@ export default function App() {
                         <div className="mt-1 text-sm font-semibold text-[#553F30]">
                           글리세린 1~2방울
                         </div>
-                        <p className="mt-1 text-xs leading-[1.6] text-[#765B48] break-keep">
+                        <p className="mt-1 text-sm sm:text-xs leading-[1.6] text-[#765B48] break-keep">
                           그래도 뻑뻑하다면 글리세린을 1~2방울씩 섞어주면 금방 말랑해집니다.
                         </p>
                       </li>
                     </ol>
-                    <div className="flex flex-wrap items-center justify-between gap-2 border-t border-[#765B48]/10 pt-3.5">
-                      <span className="text-xs text-[#8C705B]">
+                    <div className="flex flex-wrap items-center justify-between gap-3 border-t border-[#765B48]/10 pt-3.5">
+                      <span className="text-xs sm:text-sm text-[#8C705B] break-keep">
                         겨울철·장기간 보관 시 딱딱함을 부드럽게 풀어주는 전용 케어
                       </span>
                       <button
@@ -5223,9 +5227,9 @@ export default function App() {
                           );
                           if (glycerin) handleAddToCart(glycerin, false);
                         }}
-                        className="inline-flex min-h-[34px] items-center gap-1.5 rounded-[12px] border border-[#765B48]/20 bg-[#F7E6A1]/65 px-3 py-1.5 text-xs font-semibold text-[#553F30] hover:bg-[#765B48] hover:text-[#FFF9EB] transition-colors cursor-pointer whitespace-nowrap"
+                        className="inline-flex min-h-[44px] items-center gap-1.5 rounded-[12px] border border-[#765B48]/20 bg-[#F7E6A1]/65 px-4 py-2 text-sm sm:text-xs font-semibold text-[#553F30] hover:bg-[#765B48] hover:text-[#FFF9EB] transition-colors cursor-pointer whitespace-nowrap"
                       >
-                        <Sparkles className="h-3.5 w-3.5" />
+                        <Sparkles className="h-4 w-4" />
                         <span>소프트 글리세린 담기 (1,500원)</span>
                       </button>
                     </div>
@@ -5349,25 +5353,25 @@ export default function App() {
               </div>
             </div>
 
-            <footer className="mt-12 flex flex-col items-start justify-between gap-4 border-t border-[#765B48]/15 pt-8 sm:flex-row sm:items-center">
-              <div className="flex items-center gap-3">
+            <footer className="mt-12 w-full max-w-full flex flex-col items-start justify-between gap-4 border-t border-[#765B48]/15 pt-8 sm:flex-row sm:items-center">
+              <div className="flex flex-wrap items-center gap-3">
                 <span className="font-display text-xl text-[#553F30]">MELLOW PLAY</span>
                 <span className="text-xs text-[#8C705B]">
                   슬라임 &amp; 왁뿌볼 전문 아틀리에
                 </span>
               </div>
 
-              <div className="flex flex-wrap items-center gap-6 text-xs text-[#765B48]">
-                <a href="#hero" className="hover:underline underline-offset-4">
+              <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-xs text-[#765B48]">
+                <a href="#hero" className="py-1 hover:underline underline-offset-4">
                   맨 위로
                 </a>
-                <a href="#collection" className="hover:underline underline-offset-4">
+                <a href="#collection" className="py-1 hover:underline underline-offset-4">
                   전체 제품
                 </a>
-                <a href="#review" className="hover:underline underline-offset-4">
+                <a href="#review" className="py-1 hover:underline underline-offset-4">
                   안전 인증
                 </a>
-                <a href="#faq" className="hover:underline underline-offset-4">
+                <a href="#faq" className="py-1 hover:underline underline-offset-4">
                   자주 묻는 질문
                 </a>
                 <span>© 2026 MELLOW PLAY. All rights reserved.</span>
@@ -5390,18 +5394,18 @@ export default function App() {
             onClick={() => setCartOpen(false)}
             aria-hidden="true"
           />
-          <aside className="relative z-10 flex h-full w-full max-w-md flex-col bg-[#FFF9EB] text-[#765B48] shadow-2xl border-l border-[#765B48]/15">
-            <div className="border-b border-[#765B48]/15 px-6 pt-4 pb-3">
-              <div className="flex items-center justify-between">
-                <div>
-                  <h2 className="font-display text-xl text-[#553F30]">
+          <aside className="relative z-10 flex h-dvh w-full max-w-full sm:max-w-md flex-col bg-[#FFF9EB] text-[#765B48] shadow-2xl border-l border-[#765B48]/15">
+            <div className="border-b border-[#765B48]/15 px-5 sm:px-6 pt-4 pb-3">
+              <div className="flex items-center justify-between gap-2">
+                <div className="min-w-0">
+                  <h2 className="font-display text-xl text-[#553F30] truncate">
                     {drawerTab === 'cart'
                       ? `내 장바구니 (${totalItems})`
                       : user
                         ? `결제 내역 · 실시간 배송 (${orders.length})`
                         : '결제 내역 · 실시간 배송'}
                   </h2>
-                  <p className="text-xs text-[#8C705B]">
+                  <p className="text-xs text-[#8C705B] break-keep">
                     {drawerTab === 'cart'
                       ? freeShippingRemaining > 0
                         ? `${formatKRW(freeShippingRemaining)} 추가 시 무료배송 적용`
@@ -5417,7 +5421,7 @@ export default function App() {
                   type="button"
                   aria-label="창 닫기"
                   onClick={() => setCartOpen(false)}
-                  className="inline-flex h-10 w-10 items-center justify-center rounded-[14px] border border-[#765B48]/20 hover:bg-[#F7E6A1] cursor-pointer"
+                  className="inline-flex h-11 w-11 min-h-[44px] min-w-[44px] shrink-0 items-center justify-center rounded-[14px] border border-[#765B48]/20 hover:bg-[#F7E6A1] cursor-pointer"
                 >
                   <X className="h-5 w-5" />
                 </button>
@@ -5426,20 +5430,20 @@ export default function App() {
               <div
                 role="tablist"
                 aria-label="장바구니 및 결제 배송 탭"
-                className="mt-3 grid grid-cols-2 gap-2 rounded-[16px] bg-[#F7E6A1]/35 p-1 border border-[#765B48]/12"
+                className="mt-3 grid grid-cols-2 gap-2 rounded-[16px] bg-[#F7E6A1]/35 p-1.5 border border-[#765B48]/12"
               >
                 <button
                   type="button"
                   role="tab"
                   aria-selected={drawerTab === 'cart'}
                   onClick={() => setDrawerTab('cart')}
-                  className={`flex items-center justify-center gap-1.5 min-h-[38px] rounded-[12px] text-xs font-semibold transition-colors cursor-pointer ${
+                  className={`flex items-center justify-center gap-1.5 min-h-[44px] rounded-[12px] text-sm sm:text-xs font-semibold transition-colors cursor-pointer ${
                     drawerTab === 'cart'
                       ? 'bg-[#765B48] text-[#FFF9EB] shadow-xs'
                       : 'text-[#765B48] hover:text-[#553F30]'
                   }`}
                 >
-                  <ShoppingBag className="h-3.5 w-3.5" />
+                  <ShoppingBag className="h-4 w-4" />
                   <span>장바구니 ({totalItems})</span>
                 </button>
                 <button
@@ -5447,13 +5451,13 @@ export default function App() {
                   role="tab"
                   aria-selected={drawerTab === 'orders'}
                   onClick={() => setDrawerTab('orders')}
-                  className={`flex items-center justify-center gap-1.5 min-h-[38px] rounded-[12px] text-xs font-semibold transition-colors cursor-pointer ${
+                  className={`flex items-center justify-center gap-1.5 min-h-[44px] rounded-[12px] text-sm sm:text-xs font-semibold transition-colors cursor-pointer ${
                     drawerTab === 'orders'
                       ? 'bg-[#765B48] text-[#FFF9EB] shadow-xs'
                       : 'text-[#765B48] hover:text-[#553F30]'
                   }`}
                 >
-                  <Truck className="h-3.5 w-3.5" />
+                  <Truck className="h-4 w-4" />
                   <span>
                     {(user || activeGuestLookupKey) && orders.length > 0
                       ? `결제 · 배송 (${orders.length})`
@@ -5560,14 +5564,14 @@ export default function App() {
                         </p>
                       )}
 
-                      <div className="mt-4 flex flex-col gap-2">
+                      <div className="mt-4 flex flex-col gap-2.5">
                         <button
                           type="button"
                           onClick={handleGoogleSignIn}
                           disabled={authLoading}
-                          className="inline-flex min-h-[42px] w-full items-center justify-center gap-2 rounded-[14px] bg-[#765B48] px-4 py-2 text-xs font-semibold text-[#FFF9EB] hover:bg-[#553F30] transition-colors cursor-pointer disabled:opacity-60"
+                          className="inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-[14px] bg-[#765B48] px-4 py-2.5 text-sm sm:text-xs font-semibold text-[#FFF9EB] hover:bg-[#553F30] transition-colors cursor-pointer disabled:opacity-60"
                         >
-                          <LogIn className="h-3.5 w-3.5" />
+                          <LogIn className="h-4 w-4" />
                           <span>
                             {authLoading ? '로그인 창 여는 중...' : 'Google 계정으로 로그인하기'}
                           </span>
@@ -5576,7 +5580,7 @@ export default function App() {
                         <button
                           type="button"
                           onClick={() => setDrawerTab('cart')}
-                          className="inline-flex min-h-[38px] w-full items-center justify-center rounded-[14px] border border-[#765B48]/20 bg-[#FFF9EB] px-4 py-1.5 text-xs font-semibold text-[#553F30] hover:bg-[#F7E6A1]/60 transition-colors cursor-pointer"
+                          className="inline-flex min-h-[44px] w-full items-center justify-center rounded-[14px] border border-[#765B48]/20 bg-[#FFF9EB] px-4 py-2 text-sm sm:text-xs font-semibold text-[#553F30] hover:bg-[#F7E6A1]/60 transition-colors cursor-pointer"
                         >
                           장바구니로 돌아가기
                         </button>
@@ -5628,7 +5632,7 @@ export default function App() {
                             <button
                               type="button"
                               onClick={handleResetGuestLookup}
-                              className="shrink-0 rounded-[10px] border border-[#765B48]/20 bg-[#FFF9EB] px-2.5 py-1 text-[11px] font-semibold text-[#553F30] hover:bg-[#765B48] hover:text-[#FFF9EB] transition-colors cursor-pointer"
+                              className="shrink-0 min-h-[44px] rounded-[10px] border border-[#765B48]/20 bg-[#FFF9EB] px-3 py-1.5 text-xs font-semibold text-[#553F30] hover:bg-[#765B48] hover:text-[#FFF9EB] transition-colors cursor-pointer"
                             >
                               조회 닫기
                             </button>
@@ -5825,7 +5829,7 @@ export default function App() {
                             <button
                               type="button"
                               onClick={() => handleAdvanceOrderStep(activeOrder.id)}
-                              className="mt-3 w-full min-h-[38px] rounded-[12px] border border-[#765B48]/20 bg-[#FFF9EB] py-2 text-xs font-semibold text-[#553F30] hover:bg-[#F7E6A1] transition-colors cursor-pointer"
+                              className="mt-3 w-full min-h-[44px] rounded-[12px] border border-[#765B48]/20 bg-[#FFF9EB] py-2.5 text-sm sm:text-xs font-semibold text-[#553F30] hover:bg-[#F7E6A1] transition-colors cursor-pointer"
                             >
                               다음 배송 단계 바로 확인하기
                             </button>
@@ -6033,9 +6037,9 @@ export default function App() {
                         <button
                           type="button"
                           onClick={() => setDrawerTab('orders')}
-                          className="mt-4 inline-flex min-h-[38px] items-center gap-1.5 rounded-[14px] border border-[#765B48]/20 bg-[#F7E6A1]/60 px-4 py-1.5 text-xs font-semibold text-[#553F30] hover:bg-[#F7E6A1] cursor-pointer"
+                          className="mt-4 inline-flex min-h-[44px] items-center gap-1.5 rounded-[14px] border border-[#765B48]/20 bg-[#F7E6A1]/60 px-4 py-2 text-sm sm:text-xs font-semibold text-[#553F30] hover:bg-[#F7E6A1] cursor-pointer"
                         >
-                          <Truck className="h-3.5 w-3.5" />
+                          <Truck className="h-4 w-4" />
                           최근 결제 내역 · 배송 현황 보기
                         </button>
                       )}
@@ -6049,7 +6053,7 @@ export default function App() {
                               <div className="truncate text-sm font-semibold text-[#553F30]">
                                 {p.name}
                               </div>
-                              <div className="flex items-center gap-1.5 text-xs tabular-nums">
+                              <div className="flex flex-wrap items-center gap-1.5 text-xs tabular-nums">
                                 {p.originalPrice && (
                                   <span className="text-[#8C705B] line-through">
                                     {formatKRW(p.originalPrice)}
@@ -6068,7 +6072,7 @@ export default function App() {
                             <button
                               type="button"
                               onClick={() => handleAddToCart(p, false)}
-                              className="min-h-[36px] shrink-0 whitespace-nowrap rounded-[14px] bg-[#F7E6A1] px-3.5 py-1.5 text-xs font-semibold text-[#553F30] hover:bg-[#765B48] hover:text-[#FFF9EB] transition-colors cursor-pointer"
+                              className="min-h-[44px] min-w-[60px] shrink-0 whitespace-nowrap rounded-[14px] bg-[#F7E6A1] px-4 py-2 text-sm sm:text-xs font-semibold text-[#553F30] hover:bg-[#765B48] hover:text-[#FFF9EB] transition-colors cursor-pointer"
                             >
                               담기
                             </button>
@@ -6082,7 +6086,7 @@ export default function App() {
                         {cart.map(({ product, quantity }) => (
                           <div
                             key={product.id}
-                            className="flex items-center gap-3.5 rounded-[18px] border border-[#765B48]/15 bg-white/80 p-3.5"
+                            className="flex items-center gap-3 rounded-[18px] border border-[#765B48]/15 bg-white/80 p-3.5"
                           >
                             <CartItemThumbnail
                               productId={product.id}
@@ -6094,7 +6098,7 @@ export default function App() {
                               <h4 className="truncate font-semibold text-sm text-[#553F30]">
                                 {product.name}
                               </h4>
-                              <p className="flex items-center gap-1.5 text-xs text-[#8C705B] tabular-nums">
+                              <p className="flex flex-wrap items-center gap-1.5 text-xs text-[#8C705B] tabular-nums">
                                 {product.originalPrice && (
                                   <span className="line-through">
                                     {formatKRW(product.originalPrice)}
@@ -6109,25 +6113,25 @@ export default function App() {
                                   </span>
                                 )}
                               </p>
-                              <div className="mt-2 inline-flex items-center gap-2 rounded-[12px] border border-[#765B48]/15 bg-[#FFF9EB] px-2 py-0.5">
+                              <div className="mt-2 inline-flex items-center gap-1 rounded-[12px] border border-[#765B48]/15 bg-[#FFF9EB] p-0.5">
                                 <button
                                   type="button"
                                   aria-label={`${product.name} 수량 감소`}
                                   onClick={() => handleUpdateQty(product.id, -1)}
-                                  className="p-1 text-[#765B48] hover:text-[#553F30] cursor-pointer"
+                                  className="inline-flex h-11 w-11 min-h-[44px] min-w-[44px] items-center justify-center rounded-[10px] text-[#765B48] hover:bg-[#F7E6A1]/70 hover:text-[#553F30] cursor-pointer"
                                 >
-                                  <Minus className="h-3.5 w-3.5" />
+                                  <Minus className="h-4 w-4" />
                                 </button>
-                                <span className="min-w-[1.25rem] text-center text-xs font-semibold tabular-nums">
+                                <span className="min-w-[1.75rem] text-center text-sm font-semibold tabular-nums">
                                   {quantity}
                                 </span>
                                 <button
                                   type="button"
                                   aria-label={`${product.name} 수량 증가`}
                                   onClick={() => handleUpdateQty(product.id, 1)}
-                                  className="p-1 text-[#765B48] hover:text-[#553F30] cursor-pointer"
+                                  className="inline-flex h-11 w-11 min-h-[44px] min-w-[44px] items-center justify-center rounded-[10px] text-[#765B48] hover:bg-[#F7E6A1]/70 hover:text-[#553F30] cursor-pointer"
                                 >
-                                  <Plus className="h-3.5 w-3.5" />
+                                  <Plus className="h-4 w-4" />
                                 </button>
                               </div>
                             </div>
@@ -6147,7 +6151,7 @@ export default function App() {
                           {CARE_ADDON_PRODUCTS.map((addon) => (
                             <div
                               key={addon.id}
-                              className="flex items-center gap-3 py-2 first:pt-0 last:pb-0"
+                              className="flex items-center gap-3 py-2.5 first:pt-0 last:pb-0"
                             >
                               <CartItemThumbnail
                                 productId={addon.id}
@@ -6170,9 +6174,9 @@ export default function App() {
                               <button
                                 type="button"
                                 onClick={() => handleAddToCart(addon, false)}
-                                className="inline-flex min-h-[32px] shrink-0 whitespace-nowrap items-center gap-1 rounded-[11px] border border-[#765B48]/20 bg-[#F7E6A1]/65 px-2.5 py-1 text-xs font-semibold text-[#553F30] hover:bg-[#765B48] hover:text-[#FFF9EB] transition-colors cursor-pointer"
+                                className="inline-flex min-h-[44px] shrink-0 whitespace-nowrap items-center gap-1 rounded-[11px] border border-[#765B48]/20 bg-[#F7E6A1]/65 px-3.5 py-2 text-xs font-semibold text-[#553F30] hover:bg-[#765B48] hover:text-[#FFF9EB] transition-colors cursor-pointer"
                               >
-                                <Plus className="h-3 w-3" />
+                                <Plus className="h-3.5 w-3.5" />
                                 <span>담기</span>
                               </button>
                             </div>
@@ -6193,10 +6197,12 @@ export default function App() {
                                 key={rec.id}
                                 className="flex items-center gap-3 py-2.5 first:pt-0 last:pb-0"
                               >
-                                <img
+                                <SafeImage
                                   src={rec.image}
                                   alt={rec.name}
-                                  referrerPolicy="no-referrer"
+                                  variant="thumb"
+                                  fallbackTitle={rec.name}
+                                  fallbackGradient={rec.fallbackGradient}
                                   className="h-11 w-11 shrink-0 rounded-[10px] object-cover border border-[#765B48]/12"
                                 />
                                 <div className="min-w-0 flex-1">
@@ -6214,9 +6220,9 @@ export default function App() {
                                 <button
                                   type="button"
                                   onClick={() => handleAddToCart(rec, false)}
-                                  className="inline-flex min-h-[34px] shrink-0 whitespace-nowrap items-center gap-1 rounded-[12px] border border-[#765B48]/20 bg-[#FFF9EB] px-3 py-1 text-xs font-semibold text-[#553F30] hover:bg-[#765B48] hover:text-[#FFF9EB] transition-colors cursor-pointer"
+                                  className="inline-flex min-h-[44px] shrink-0 whitespace-nowrap items-center gap-1 rounded-[12px] border border-[#765B48]/20 bg-[#FFF9EB] px-3.5 py-2 text-xs font-semibold text-[#553F30] hover:bg-[#765B48] hover:text-[#FFF9EB] transition-colors cursor-pointer"
                                 >
-                                  <Plus className="h-3 w-3" />
+                                  <Plus className="h-3.5 w-3.5" />
                                   <span>담기</span>
                                 </button>
                               </div>
@@ -6232,10 +6238,10 @@ export default function App() {
                         <div className="flex items-center justify-between gap-3">
                           <div className="flex items-center gap-2.5 min-w-0">
                             {user.photoURL ? (
-                              <img
+                              <SafeImage
                                 src={user.photoURL}
                                 alt={userProfile?.displayName || user.displayName || '회원'}
-                                referrerPolicy="no-referrer"
+                                variant="avatar"
                                 className="h-7 w-7 shrink-0 rounded-full object-cover border border-[#765B48]/20"
                               />
                             ) : (
@@ -6483,7 +6489,7 @@ export default function App() {
                                   key={method}
                                   type="button"
                                   onClick={() => setPaymentMethod(method)}
-                                  className={`min-h-[38px] rounded-[12px] border px-3 py-1.5 text-xs font-semibold transition-colors cursor-pointer ${
+                                  className={`min-h-[44px] rounded-[12px] border px-3 py-2 text-sm sm:text-xs font-semibold transition-colors cursor-pointer ${
                                     selected
                                       ? 'border-[#765B48] bg-[#765B48] text-[#FFF9EB]'
                                       : 'border-[#765B48]/18 bg-white text-[#765B48] hover:bg-[#F7E6A1]/40'
@@ -6581,9 +6587,9 @@ export default function App() {
             onClick={() => setAuthModalOpen(false)}
             aria-hidden="true"
           />
-          <div className="relative z-10 w-full max-w-md rounded-[26px] border border-[#765B48]/20 bg-[#FFF9EB] p-6 sm:p-7 text-[#765B48] shadow-2xl">
+          <div className="relative z-10 max-h-[90dvh] w-full max-w-md overflow-y-auto rounded-[26px] border border-[#765B48]/20 bg-[#FFF9EB] p-5 sm:p-7 text-[#765B48] shadow-2xl">
             <div className="flex items-start justify-between gap-3">
-              <div>
+              <div className="min-w-0">
                 <div className="text-xs font-semibold text-[#8C705B]">MELLOW PLAY MEMBER</div>
                 <h2 className="mt-0.5 font-display text-2xl text-[#553F30]">
                   {user ? '내 계정 및 배송지 관리' : '로그인 / 회원가입'}
@@ -6593,9 +6599,9 @@ export default function App() {
                 type="button"
                 aria-label="로그인 창 닫기"
                 onClick={() => setAuthModalOpen(false)}
-                className="inline-flex h-9 w-9 items-center justify-center rounded-[12px] border border-[#765B48]/20 hover:bg-[#F7E6A1] cursor-pointer"
+                className="inline-flex h-11 w-11 min-h-[44px] min-w-[44px] shrink-0 items-center justify-center rounded-[12px] border border-[#765B48]/20 hover:bg-[#F7E6A1] cursor-pointer"
               >
-                <X className="h-4 w-4" />
+                <X className="h-5 w-5" />
               </button>
             </div>
 
@@ -6652,10 +6658,10 @@ export default function App() {
                 <div className="flex items-center justify-between gap-3 rounded-[18px] border border-[#765B48]/15 bg-white/85 p-3.5">
                   <div className="flex items-center gap-3 min-w-0">
                     {user.photoURL ? (
-                      <img
+                      <SafeImage
                         src={user.photoURL}
                         alt={userProfile?.displayName || user.displayName || '회원'}
-                        referrerPolicy="no-referrer"
+                        variant="avatar"
                         className="h-11 w-11 shrink-0 rounded-full object-cover border border-[#765B48]/20"
                       />
                     ) : (
@@ -6674,7 +6680,7 @@ export default function App() {
                     type="button"
                     onClick={handleSignOut}
                     disabled={authLoading}
-                    className="inline-flex min-h-[34px] shrink-0 items-center gap-1 rounded-[12px] border border-[#765B48]/20 px-3 py-1 text-xs font-medium text-[#765B48] hover:bg-[#F3D1DC]/40 cursor-pointer"
+                    className="inline-flex min-h-[44px] shrink-0 items-center gap-1 rounded-[12px] border border-[#765B48]/20 px-3 py-1.5 text-xs font-medium text-[#765B48] hover:bg-[#F3D1DC]/40 cursor-pointer"
                   >
                     <LogOut className="h-3.5 w-3.5" />
                     <span>로그아웃</span>
@@ -6698,7 +6704,7 @@ export default function App() {
                     <button
                       type="button"
                       onClick={openOnboardingModal}
-                      className="flex w-full items-center justify-between gap-2 rounded-[12px] border border-[#765B48]/18 bg-white/90 px-3 py-2 text-xs font-semibold text-[#553F30] hover:bg-[#FFF9EB] transition-colors cursor-pointer"
+                      className="flex w-full min-h-[44px] items-center justify-between gap-2 rounded-[12px] border border-[#765B48]/18 bg-white/90 px-3 py-2 text-xs font-semibold text-[#553F30] hover:bg-[#FFF9EB] transition-colors cursor-pointer"
                     >
                       <span className="inline-flex items-center gap-1.5">
                         <Gift className="h-4 w-4 text-[#B4536F]" />
@@ -6721,7 +6727,7 @@ export default function App() {
                       value={profileName}
                       onChange={(e) => setProfileName(e.target.value)}
                       placeholder="이름"
-                      className="w-full rounded-[14px] border border-[#765B48]/20 bg-white px-3.5 py-2 text-sm text-[#553F30] focus:border-[#765B48] focus:outline-none"
+                      className="w-full rounded-[14px] border border-[#765B48]/20 bg-white px-3.5 py-2.5 text-sm text-[#553F30] focus:border-[#765B48] focus:outline-none"
                     />
                   </div>
                   <div>
@@ -6735,7 +6741,7 @@ export default function App() {
                       value={profilePhone}
                       onChange={(e) => setProfilePhone(e.target.value)}
                       placeholder="010-0000-0000"
-                      className="w-full rounded-[14px] border border-[#765B48]/20 bg-white px-3.5 py-2 text-sm text-[#553F30] focus:border-[#765B48] focus:outline-none"
+                      className="w-full rounded-[14px] border border-[#765B48]/20 bg-white px-3.5 py-2.5 text-sm text-[#553F30] focus:border-[#765B48] focus:outline-none"
                     />
                   </div>
                   <div>
@@ -6749,7 +6755,7 @@ export default function App() {
                       value={profileAddress}
                       onChange={(e) => setProfileAddress(e.target.value)}
                       placeholder="도로명 주소 및 상세 주소"
-                      className="w-full rounded-[14px] border border-[#765B48]/20 bg-white px-3.5 py-2 text-sm text-[#553F30] focus:border-[#765B48] focus:outline-none"
+                      className="w-full rounded-[14px] border border-[#765B48]/20 bg-white px-3.5 py-2.5 text-sm text-[#553F30] focus:border-[#765B48] focus:outline-none"
                     />
                   </div>
                   <div>
@@ -6764,7 +6770,7 @@ export default function App() {
                             key={method}
                             type="button"
                             onClick={() => setProfilePayment(method)}
-                            className={`min-h-[36px] rounded-[12px] border px-2.5 py-1 text-xs font-semibold transition-colors cursor-pointer ${
+                            className={`min-h-[44px] rounded-[12px] border px-3 py-2 text-sm sm:text-xs font-semibold transition-colors cursor-pointer ${
                               selected
                                 ? 'border-[#765B48] bg-[#765B48] text-[#FFF9EB]'
                                 : 'border-[#765B48]/18 bg-white text-[#765B48] hover:bg-[#F7E6A1]/40'
@@ -6787,7 +6793,7 @@ export default function App() {
                     <button
                       type="submit"
                       disabled={profileSaving}
-                      className="flex-1 min-h-[42px] rounded-[14px] bg-[#F7E6A1] border border-[#765B48]/25 text-xs font-semibold text-[#553F30] hover:bg-[#765B48] hover:text-[#FFF9EB] transition-colors cursor-pointer disabled:opacity-60"
+                      className="flex-1 min-h-[44px] rounded-[14px] bg-[#F7E6A1] border border-[#765B48]/25 text-sm sm:text-xs font-semibold text-[#553F30] hover:bg-[#765B48] hover:text-[#FFF9EB] transition-colors cursor-pointer disabled:opacity-60"
                     >
                       {profileSaving ? '저장 중...' : '기본 배송지 저장'}
                     </button>
@@ -6798,7 +6804,7 @@ export default function App() {
                         setDrawerTab('orders');
                         setCartOpen(true);
                       }}
-                      className="min-h-[42px] rounded-[14px] bg-[#765B48] px-4 text-xs font-semibold text-[#FFF9EB] hover:bg-[#553F30] transition-colors cursor-pointer"
+                      className="min-h-[44px] rounded-[14px] bg-[#765B48] px-4 text-sm sm:text-xs font-semibold text-[#FFF9EB] hover:bg-[#553F30] transition-colors cursor-pointer"
                     >
                       내 주문 ({orders.length})
                     </button>
@@ -6827,7 +6833,7 @@ export default function App() {
             }}
             aria-hidden="true"
           />
-          <div className="relative z-10 max-h-[90vh] w-full max-w-md overflow-y-auto rounded-[28px] border border-[#765B48]/20 bg-[#FFF9EB] p-6 sm:p-7 text-[#765B48] shadow-2xl">
+          <div className="relative z-10 max-h-[90dvh] w-full max-w-md overflow-y-auto rounded-[28px] border border-[#765B48]/20 bg-[#FFF9EB] p-5 sm:p-7 text-[#765B48] shadow-2xl">
             {onboardingCelebrationPoints !== null ? (
               <div className="py-3 text-center space-y-5">
                 <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-[22px] border border-[#765B48]/18 bg-[#F7E6A1] text-[#553F30]">
@@ -6887,9 +6893,9 @@ export default function App() {
                     type="button"
                     aria-label="회원가입 창 닫기"
                     onClick={() => setOnboardingModalOpen(false)}
-                    className="inline-flex h-9 w-9 items-center justify-center rounded-[12px] border border-[#765B48]/20 hover:bg-[#F7E6A1] cursor-pointer"
+                    className="inline-flex h-11 w-11 min-h-[44px] min-w-[44px] shrink-0 items-center justify-center rounded-[12px] border border-[#765B48]/20 hover:bg-[#F7E6A1] cursor-pointer"
                   >
-                    <X className="h-4 w-4" />
+                    <X className="h-5 w-5" />
                   </button>
                 </div>
 
@@ -7115,11 +7121,11 @@ export default function App() {
             aria-hidden="true"
           />
 
-          <div className="relative z-10 flex max-h-[86vh] w-full max-w-4xl flex-col overflow-hidden rounded-[28px] border border-[#765B48]/20 bg-[#FFF9EB] text-[#553F30] shadow-2xl">
+          <div className="relative z-10 flex max-h-[86dvh] w-full max-w-4xl flex-col overflow-hidden rounded-[28px] border border-[#765B48]/20 bg-[#FFF9EB] text-[#553F30] shadow-2xl">
             {/* Header */}
-            <div className="border-b border-[#765B48]/14 bg-[#F7E6A1] px-6 py-5 sm:px-7">
+            <div className="border-b border-[#765B48]/14 bg-[#F7E6A1] px-5 py-4 sm:px-7 sm:py-5">
               <div className="flex items-start justify-between gap-4">
-                <div>
+                <div className="min-w-0">
                   <div className="text-xs font-semibold text-[#765B48]">
                     MELLOW PLAY 고객 후기
                   </div>
@@ -7137,7 +7143,7 @@ export default function App() {
                   type="button"
                   aria-label="리뷰 창 닫기"
                   onClick={() => setReviewsModalOpen(false)}
-                  className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-[14px] border border-[#765B48]/20 bg-[#FFF9EB] text-[#553F30] hover:bg-[#765B48] hover:text-[#FFF9EB] transition-colors cursor-pointer"
+                  className="inline-flex h-11 w-11 min-h-[44px] min-w-[44px] shrink-0 items-center justify-center rounded-[14px] border border-[#765B48]/20 bg-[#FFF9EB] text-[#553F30] hover:bg-[#765B48] hover:text-[#FFF9EB] transition-colors cursor-pointer"
                 >
                   <X className="h-5 w-5" />
                 </button>
@@ -7169,7 +7175,7 @@ export default function App() {
                         key={tab.key}
                         type="button"
                         onClick={() => setReviewFilter(tab.key)}
-                        className={`min-h-[36px] rounded-[14px] px-3.5 py-1.5 text-xs font-semibold transition-colors cursor-pointer ${
+                        className={`min-h-[44px] rounded-[14px] px-4 py-2 text-sm sm:text-xs font-semibold transition-colors cursor-pointer ${
                           active
                             ? 'bg-[#765B48] text-[#FFF9EB]'
                             : 'border border-[#765B48]/20 bg-[#FFF9EB] text-[#553F30] hover:bg-white'
@@ -7184,9 +7190,9 @@ export default function App() {
                 <button
                   type="button"
                   onClick={() => openReviewComposer()}
-                  className="inline-flex min-h-[36px] items-center gap-1.5 rounded-[14px] bg-[#765B48] px-4 py-1.5 text-xs font-semibold text-[#FFF9EB] hover:bg-[#553F30] transition-colors cursor-pointer"
+                  className="inline-flex min-h-[44px] items-center gap-1.5 rounded-[14px] bg-[#765B48] px-4 py-2 text-sm sm:text-xs font-semibold text-[#FFF9EB] hover:bg-[#553F30] transition-colors cursor-pointer"
                 >
-                  <PenLine className="h-3.5 w-3.5" />
+                  <PenLine className="h-4 w-4" />
                   <span>후기 작성하기</span>
                 </button>
               </div>
@@ -7313,11 +7319,11 @@ export default function App() {
             aria-hidden="true"
           />
 
-          <div className="relative z-10 flex max-h-[88vh] w-full max-w-4xl flex-col overflow-hidden rounded-[28px] border border-[#765B48]/20 bg-[#FFF9EB] text-[#553F30] shadow-2xl">
+          <div className="relative z-10 flex max-h-[88dvh] w-full max-w-4xl flex-col overflow-hidden rounded-[28px] border border-[#765B48]/20 bg-[#FFF9EB] text-[#553F30] shadow-2xl">
             {/* Warm Butter Yellow Header */}
-            <div className="border-b border-[#765B48]/14 bg-[#F7E6A1] px-6 py-5 sm:px-7">
+            <div className="border-b border-[#765B48]/14 bg-[#F7E6A1] px-5 py-4 sm:px-7 sm:py-5">
               <div className="flex items-start justify-between gap-4">
-                <div>
+                <div className="min-w-0">
                   <div className="text-xs font-semibold text-[#765B48]">
                     MELLOW SHOP ·{' '}
                     {selectedCategory === 'slime'
@@ -7352,7 +7358,7 @@ export default function App() {
                   type="button"
                   aria-label="제품 창 닫기"
                   onClick={() => setCategoryModalOpen(false)}
-                  className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-[14px] border border-[#765B48]/20 bg-[#FFF9EB] text-[#553F30] hover:bg-[#765B48] hover:text-[#FFF9EB] transition-colors cursor-pointer"
+                  className="inline-flex h-11 w-11 min-h-[44px] min-w-[44px] shrink-0 items-center justify-center rounded-[14px] border border-[#765B48]/20 bg-[#FFF9EB] text-[#553F30] hover:bg-[#765B48] hover:text-[#FFF9EB] transition-colors cursor-pointer"
                 >
                   <X className="h-5 w-5" />
                 </button>
@@ -7383,7 +7389,7 @@ export default function App() {
                       key={tab.key}
                       type="button"
                       onClick={() => setSelectedCategory(tab.key)}
-                      className={`min-h-[36px] rounded-[14px] px-3.5 py-1.5 text-xs font-semibold transition-colors cursor-pointer ${
+                      className={`min-h-[44px] rounded-[14px] px-4 py-2 text-sm sm:text-xs font-semibold transition-colors cursor-pointer ${
                         active
                           ? 'bg-[#765B48] text-[#FFF9EB]'
                           : 'border border-[#765B48]/20 bg-[#FFF9EB] text-[#553F30] hover:bg-white'
@@ -7471,9 +7477,9 @@ export default function App() {
             aria-hidden="true"
           />
 
-          <div className="relative z-10 flex max-h-[86vh] w-full max-w-2xl flex-col overflow-hidden rounded-[28px] border border-[#765B48]/20 bg-[#FFF9EB] text-[#553F30] shadow-2xl">
-            <div className="border-b border-[#765B48]/14 bg-[#F7E6A1] px-6 py-5 flex items-start justify-between gap-4">
-              <div>
+          <div className="relative z-10 flex max-h-[86dvh] w-full max-w-2xl flex-col overflow-hidden rounded-[28px] border border-[#765B48]/20 bg-[#FFF9EB] text-[#553F30] shadow-2xl">
+            <div className="border-b border-[#765B48]/14 bg-[#F7E6A1] px-5 py-4 sm:px-6 sm:py-5 flex items-start justify-between gap-4">
+              <div className="min-w-0">
                 <div className="text-xs font-semibold text-[#765B48]">
                   MELLOW WISHLIST
                 </div>
@@ -7491,7 +7497,7 @@ export default function App() {
                 type="button"
                 aria-label="찜한 상품 창 닫기"
                 onClick={() => setWishlistOpen(false)}
-                className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-[14px] border border-[#765B48]/20 bg-[#FFF9EB] text-[#553F30] hover:bg-[#765B48] hover:text-[#FFF9EB] transition-colors cursor-pointer"
+                className="inline-flex h-11 w-11 min-h-[44px] min-w-[44px] shrink-0 items-center justify-center rounded-[14px] border border-[#765B48]/20 bg-[#FFF9EB] text-[#553F30] hover:bg-[#765B48] hover:text-[#FFF9EB] transition-colors cursor-pointer"
               >
                 <X className="h-5 w-5" />
               </button>
@@ -7532,10 +7538,12 @@ export default function App() {
                         onClick={() => openProductDetail(product)}
                         className="flex items-center gap-3.5 text-left min-w-0 flex-1 group cursor-pointer"
                       >
-                        <img
+                        <SafeImage
                           src={product.image}
                           alt={product.name}
-                          referrerPolicy="no-referrer"
+                          variant="thumb"
+                          fallbackTitle={product.name}
+                          fallbackGradient={product.fallbackGradient}
                           className="h-16 w-16 shrink-0 rounded-[14px] object-cover border border-[#765B48]/12"
                         />
                         <div className="min-w-0">
@@ -7572,9 +7580,9 @@ export default function App() {
                               ? openProductDetail(product)
                               : handleAddToCart(product, false)
                           }
-                          className="inline-flex min-h-[38px] whitespace-nowrap items-center gap-1.5 rounded-[13px] bg-[#F7E6A1] border border-[#765B48]/20 px-3.5 py-1.5 text-xs font-semibold text-[#553F30] hover:bg-[#765B48] hover:text-[#FFF9EB] transition-colors cursor-pointer"
+                          className="inline-flex min-h-[44px] whitespace-nowrap items-center gap-1.5 rounded-[13px] bg-[#F7E6A1] border border-[#765B48]/20 px-4 py-2 text-sm sm:text-xs font-semibold text-[#553F30] hover:bg-[#765B48] hover:text-[#FFF9EB] transition-colors cursor-pointer"
                         >
-                          <ShoppingBag className="h-3.5 w-3.5" />
+                          <ShoppingBag className="h-4 w-4" />
                           <span>
                             {product.id === 'custom-diy-set' ? '구성 고르기' : '장바구니 담기'}
                           </span>
@@ -7583,7 +7591,7 @@ export default function App() {
                           type="button"
                           aria-label={`${product.name} 찜 해제`}
                           onClick={(e) => toggleWishlist(product, e)}
-                          className="inline-flex h-[38px] w-[38px] shrink-0 items-center justify-center rounded-[13px] border border-[#B4536F]/30 bg-[#F3D1DC]/55 text-[#B4536F] hover:bg-[#B4536F] hover:text-[#FFF9EB] transition-colors cursor-pointer"
+                          className="inline-flex h-11 w-11 min-h-[44px] min-w-[44px] shrink-0 items-center justify-center rounded-[13px] border border-[#B4536F]/30 bg-[#F3D1DC]/55 text-[#B4536F] hover:bg-[#B4536F] hover:text-[#FFF9EB] transition-colors cursor-pointer"
                         >
                           <Heart className="h-4 w-4" fill="currentColor" />
                         </button>
@@ -7607,7 +7615,7 @@ export default function App() {
                 <button
                   type="button"
                   onClick={handleAddAllWishlistToCart}
-                  className="inline-flex min-h-[44px] whitespace-nowrap items-center gap-2 rounded-[16px] bg-[#765B48] px-5 py-2.5 text-xs sm:text-sm font-semibold text-[#FFF9EB] hover:bg-[#553F30] transition-colors cursor-pointer"
+                  className="inline-flex min-h-[44px] whitespace-nowrap items-center gap-2 rounded-[16px] bg-[#765B48] px-5 py-2.5 text-sm font-semibold text-[#FFF9EB] hover:bg-[#553F30] transition-colors cursor-pointer"
                 >
                   <ShoppingBag className="h-4 w-4" />
                   <span>전체 장바구니 담기 ({wishlistProducts.length}종)</span>
@@ -7621,7 +7629,7 @@ export default function App() {
       {/* PRODUCT DETAIL & PURCHASE MODAL (hocslime.co.kr/shop style) */}
       {selectedProduct && (
         <div
-          className="fixed inset-0 z-[60] flex items-center justify-center p-3 sm:p-5"
+          className="fixed inset-0 z-[60] flex items-center justify-center p-2.5 sm:p-5"
           role="dialog"
           aria-modal="true"
           aria-label={`${selectedProduct.name} 상품 상세 소개 및 구매`}
@@ -7632,10 +7640,10 @@ export default function App() {
             aria-hidden="true"
           />
 
-          <div className="relative z-10 flex max-h-[90vh] w-full max-w-4xl flex-col overflow-hidden rounded-[28px] border border-[#765B48]/20 bg-[#FFF9EB] text-[#553F30] shadow-2xl">
+          <div className="relative z-10 flex max-h-[90dvh] w-full max-w-4xl flex-col overflow-hidden rounded-[28px] border border-[#765B48]/20 bg-[#FFF9EB] text-[#553F30] shadow-2xl">
             {/* Top Bar */}
-            <div className="flex items-center justify-between gap-3 border-b border-[#765B48]/14 bg-[#F7E6A1]/65 px-5 py-3.5 sm:px-7">
-              <div className="flex items-center gap-1.5 text-xs font-medium text-[#765B48] truncate">
+            <div className="flex items-center justify-between gap-3 border-b border-[#765B48]/14 bg-[#F7E6A1]/65 px-4 py-3 sm:px-7 sm:py-3.5">
+              <div className="flex items-center gap-1.5 text-xs font-medium text-[#765B48] truncate min-w-0">
                 <span>MELLOW SHOP</span>
                 <ChevronRight className="h-3.5 w-3.5 shrink-0" />
                 <span>{selectedProduct.categoryLabel}</span>
@@ -7649,9 +7657,9 @@ export default function App() {
                 type="button"
                 aria-label="상품 상세 닫기"
                 onClick={() => setSelectedProduct(null)}
-                className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-[12px] border border-[#765B48]/20 bg-[#FFF9EB] text-[#553F30] hover:bg-[#765B48] hover:text-[#FFF9EB] transition-colors cursor-pointer"
+                className="inline-flex h-11 w-11 min-h-[44px] min-w-[44px] shrink-0 items-center justify-center rounded-[12px] border border-[#765B48]/20 bg-[#FFF9EB] text-[#553F30] hover:bg-[#765B48] hover:text-[#FFF9EB] transition-colors cursor-pointer"
               >
-                <X className="h-4 w-4" />
+                <X className="h-5 w-5" />
               </button>
             </div>
 
@@ -7759,12 +7767,15 @@ export default function App() {
                 return (
                   <div className="grid grid-cols-1 gap-6 md:grid-cols-12 md:gap-8">
                     {/* Left: Circular Product-Only Gallery */}
-                    <div className="md:col-span-5 flex flex-col items-center justify-start space-y-4 md:pt-2">
-                      <div className="relative mx-auto aspect-square w-full max-w-[300px] overflow-hidden rounded-full border-2 border-[#765B48]/18 bg-white ring-4 ring-[#F7E6A1]/45 shadow-sm">
-                        <img
+                    <div className="min-w-0 md:col-span-5 flex flex-col items-center justify-start space-y-4 md:pt-2">
+                      <div className="relative mx-auto aspect-square w-full max-w-[260px] sm:max-w-[300px] overflow-hidden rounded-full border-2 border-[#765B48]/18 bg-white ring-4 ring-[#F7E6A1]/45 shadow-sm">
+                        <SafeImage
                           src={mainPreviewSrc}
                           alt={mainPreviewAlt}
-                          referrerPolicy="no-referrer"
+                          variant="product"
+                          loading="eager"
+                          fallbackTitle={selectedProduct.name}
+                          fallbackGradient={selectedProduct.fallbackGradient}
                           className="h-full w-full object-cover object-center scale-[1.12]"
                         />
                       </div>
@@ -7793,10 +7804,12 @@ export default function App() {
                                         : 'border-[#765B48]/20 opacity-80 group-hover:opacity-100 group-hover:border-[#765B48]'
                                     }`}
                                   >
-                                    <img
+                                    <SafeImage
                                       src={item.image}
                                       alt={item.name}
-                                      referrerPolicy="no-referrer"
+                                      variant="thumb"
+                                      fallbackTitle={item.name}
+                                      fallbackGradient={item.fallbackGradient}
                                       className="h-full w-full object-cover object-center scale-[1.12] transition-transform duration-200 group-hover:scale-[1.18]"
                                     />
                                   </div>
@@ -7835,10 +7848,11 @@ export default function App() {
                                         : 'border-[#765B48]/20 opacity-75 hover:opacity-100'
                                     }`}
                                   >
-                                    <img
+                                    <SafeImage
                                       src={img.src}
                                       alt={img.caption}
-                                      referrerPolicy="no-referrer"
+                                      variant="thumb"
+                                      fallbackTitle={img.caption}
                                       className="h-full w-full object-cover object-center scale-[1.12]"
                                     />
                                   </button>
@@ -7864,10 +7878,11 @@ export default function App() {
                                       : 'border-[#765B48]/20 opacity-75 hover:opacity-100'
                                   }`}
                                 >
-                                  <img
+                                  <SafeImage
                                     src={img.src}
                                     alt={img.caption}
-                                    referrerPolicy="no-referrer"
+                                    variant="thumb"
+                                    fallbackTitle={img.caption}
                                     className="h-full w-full object-cover object-center scale-[1.12]"
                                   />
                                 </button>
@@ -7879,7 +7894,7 @@ export default function App() {
                     </div>
 
                     {/* Right: Specs & Purchase Controls (or Custom Set Option Picker) */}
-                    <div className="flex flex-col justify-between md:col-span-7">
+                    <div className="flex min-w-0 flex-col justify-between md:col-span-7">
                       <div>
                         <div className="flex flex-wrap items-center gap-2 text-xs text-[#8C705B]">
                           <span className="font-semibold text-[#765B48]">
@@ -7931,9 +7946,9 @@ export default function App() {
                                             onClick={(e) =>
                                               handleClearCustomSlot(slotIdx, e)
                                             }
-                                            className="absolute -top-1 -right-1 z-10 inline-flex h-6 w-6 items-center justify-center rounded-full border border-[#765B48]/25 bg-[#FFF9EB] text-[#765B48] shadow-xs hover:border-[#B91C1C]/40 hover:bg-[#FEE2E2] hover:text-[#B91C1C] transition-colors cursor-pointer"
+                                            className="absolute -top-1 -right-1 z-10 inline-flex h-7 w-7 items-center justify-center rounded-full border border-[#765B48]/25 bg-[#FFF9EB] text-[#765B48] shadow-xs hover:border-[#B91C1C]/40 hover:bg-[#FEE2E2] hover:text-[#B91C1C] transition-colors cursor-pointer"
                                           >
-                                            <Trash2 className="h-3 w-3" />
+                                            <Trash2 className="h-3.5 w-3.5" />
                                           </button>
                                         )}
 
@@ -7957,10 +7972,12 @@ export default function App() {
                                           }`}
                                         >
                                           {item ? (
-                                            <img
+                                            <SafeImage
                                               src={item.image}
                                               alt={item.name}
-                                              referrerPolicy="no-referrer"
+                                              variant="thumb"
+                                              fallbackTitle={item.name}
+                                              fallbackGradient={item.fallbackGradient}
                                               className="h-full w-full object-cover scale-[1.12]"
                                             />
                                           ) : (
@@ -7996,7 +8013,7 @@ export default function App() {
                                 <div className="mb-2.5 text-[11px] font-semibold text-[#8C705B]">
                                   슬라임 4종 (150ml)
                                 </div>
-                                <div className="grid grid-cols-4 gap-x-2.5 gap-y-3">
+                                <div className="grid grid-cols-2 sm:grid-cols-4 gap-x-2.5 gap-y-3">
                                   {customSlimeOptions.map((item) => {
                                     const pickedCount = customSetIds.filter(
                                       (id) => id === item.id
@@ -8020,10 +8037,12 @@ export default function App() {
                                                   : 'border-[#765B48]/16 group-hover:border-[#765B48]/60'
                                             }`}
                                           >
-                                            <img
+                                            <SafeImage
                                               src={item.image}
                                               alt={item.name}
-                                              referrerPolicy="no-referrer"
+                                              variant="thumb"
+                                              fallbackTitle={item.name}
+                                              fallbackGradient={item.fallbackGradient}
                                               className="h-full w-full object-cover scale-[1.2] transition-transform duration-200 group-hover:scale-[1.28]"
                                             />
                                           </div>
@@ -8074,10 +8093,12 @@ export default function App() {
                                                   : 'border-[#765B48]/16 group-hover:border-[#765B48]/60'
                                             }`}
                                           >
-                                            <img
+                                            <SafeImage
                                               src={item.image}
                                               alt={item.name}
-                                              referrerPolicy="no-referrer"
+                                              variant="thumb"
+                                              fallbackTitle={item.name}
+                                              fallbackGradient={item.fallbackGradient}
                                               className="h-full w-full object-cover scale-[1.08] transition-transform duration-200 group-hover:scale-[1.15]"
                                             />
                                           </div>
@@ -8147,26 +8168,26 @@ export default function App() {
 
                       {/* Quantity & Checkout CTAs */}
                       <div className="mt-5 space-y-3 border-t border-[#765B48]/14 pt-4">
-                        <div className="flex items-center justify-between gap-3">
-                          <div className="inline-flex items-center gap-2 rounded-[14px] border border-[#765B48]/20 bg-white px-2 py-1">
+                        <div className="flex flex-wrap items-center justify-between gap-3">
+                          <div className="inline-flex items-center gap-1 rounded-[14px] border border-[#765B48]/20 bg-white p-1">
                             <button
                               type="button"
                               aria-label="수량 줄이기"
                               onClick={() => setDetailQty((q) => Math.max(1, q - 1))}
-                              className="inline-flex h-8 w-8 items-center justify-center rounded-[10px] text-[#553F30] hover:bg-[#F7E6A1] cursor-pointer"
+                              className="inline-flex h-11 w-11 min-h-[44px] min-w-[44px] items-center justify-center rounded-[10px] text-[#553F30] hover:bg-[#F7E6A1] cursor-pointer"
                             >
-                              <Minus className="h-3.5 w-3.5" />
+                              <Minus className="h-4 w-4" />
                             </button>
-                            <span className="min-w-[26px] text-center text-sm font-bold text-[#553F30] tabular-nums">
+                            <span className="min-w-[30px] text-center text-sm font-bold text-[#553F30] tabular-nums">
                               {detailQty}
                             </span>
                             <button
                               type="button"
                               aria-label="수량 늘리기"
                               onClick={() => setDetailQty((q) => Math.min(20, q + 1))}
-                              className="inline-flex h-8 w-8 items-center justify-center rounded-[10px] text-[#553F30] hover:bg-[#F7E6A1] cursor-pointer"
+                              className="inline-flex h-11 w-11 min-h-[44px] min-w-[44px] items-center justify-center rounded-[10px] text-[#553F30] hover:bg-[#F7E6A1] cursor-pointer"
                             >
-                              <Plus className="h-3.5 w-3.5" />
+                              <Plus className="h-4 w-4" />
                             </button>
                           </div>
 
@@ -8301,7 +8322,7 @@ export default function App() {
                         role="tab"
                         aria-selected={active}
                         onClick={() => setDetailTab(tab.key)}
-                        className={`min-h-[38px] rounded-[14px] px-4 py-1.5 text-xs sm:text-sm font-semibold transition-colors cursor-pointer ${
+                        className={`min-h-[44px] rounded-[14px] px-4 py-2 text-sm font-semibold transition-colors cursor-pointer ${
                           active
                             ? 'bg-[#765B48] text-[#FFF9EB]'
                             : 'border border-[#765B48]/18 bg-white text-[#765B48] hover:bg-[#F7E6A1]/45'
@@ -8346,7 +8367,7 @@ export default function App() {
                     {/* Visual Showcase Images inside Detail Page */}
                     {selectedProduct.category === 'wakppu' ? (
                       <div className="space-y-3">
-                        <div className="flex items-center justify-between gap-2">
+                        <div className="flex flex-wrap items-center justify-between gap-2">
                           <h4 className="font-display text-lg text-[#553F30]">
                             다른 색상 왁뿌볼도 만나보세요
                           </h4>
@@ -8365,10 +8386,12 @@ export default function App() {
                                 className="group overflow-hidden rounded-[20px] border border-[#765B48]/14 bg-white p-2.5 text-left transition-all duration-200 hover:-translate-y-0.5 hover:border-[#765B48]/35 hover:shadow-md cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#765B48]"
                               >
                                 <div className="aspect-[4/3] overflow-hidden rounded-[14px] bg-[#FFF9EB]">
-                                  <img
+                                  <SafeImage
                                     src={otherWakppu.image}
                                     alt={otherWakppu.name}
-                                    referrerPolicy="no-referrer"
+                                    variant="product"
+                                    fallbackTitle={otherWakppu.name}
+                                    fallbackGradient={otherWakppu.fallbackGradient}
                                     className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.04]"
                                   />
                                 </div>
@@ -8397,10 +8420,12 @@ export default function App() {
                             className="overflow-hidden rounded-[20px] border border-[#765B48]/14 bg-white p-2.5"
                           >
                             <div className="aspect-[4/3] overflow-hidden rounded-[14px]">
-                              <img
+                              <SafeImage
                                 src={img.src}
                                 alt={img.caption}
-                                referrerPolicy="no-referrer"
+                                variant="product"
+                                fallbackTitle={img.caption}
+                                fallbackGradient={selectedProduct.fallbackGradient}
                                 className="h-full w-full object-cover"
                               />
                             </div>
@@ -8429,7 +8454,7 @@ export default function App() {
                             setCategoryModalOpen(false);
                             scrollToSection('wakppu-playground');
                           }}
-                          className="min-h-[38px] rounded-[14px] border border-[#765B48]/25 bg-[#FFF9EB] px-4 py-1.5 text-xs font-semibold text-[#553F30] hover:bg-[#765B48] hover:text-[#FFF9EB] transition-colors cursor-pointer"
+                          className="min-h-[44px] rounded-[14px] border border-[#765B48]/25 bg-[#FFF9EB] px-4 py-2 text-sm sm:text-xs font-semibold text-[#553F30] hover:bg-[#765B48] hover:text-[#FFF9EB] transition-colors cursor-pointer"
                         >
                           체험존에서 먼저 눌러보기
                         </button>
@@ -8473,38 +8498,38 @@ export default function App() {
                     {/* Interactive Melted / Hard Slime Emergency Guide inside Detail Modal */}
                     {selectedProduct.category !== 'wakppu' && (
                       <div className="rounded-[22px] border border-[#765B48]/14 bg-[#FFF9EB] p-5">
-                        <div className="flex flex-wrap items-center justify-between gap-2">
+                        <div className="flex flex-wrap items-center justify-between gap-3">
                           <h4 className="font-display text-base text-[#553F30]">
                             배송 직후 슬라임 응급처치 가이드
                           </h4>
-                          <div className="inline-flex items-center gap-1 rounded-[12px] border border-[#765B48]/15 bg-[#F7E6A1]/35 p-1">
+                          <div className="inline-flex flex-wrap items-center gap-2 rounded-[12px] border border-[#765B48]/15 bg-[#F7E6A1]/35 p-1">
                             <button
                               type="button"
                               onClick={() => setSlimeCareMode('melted')}
-                              className={`inline-flex items-center gap-1 rounded-[9px] px-2.5 py-1 text-[11px] font-semibold transition-colors cursor-pointer ${
+                              className={`inline-flex min-h-[44px] items-center gap-1.5 rounded-[9px] px-3.5 py-2 text-sm sm:text-xs font-semibold transition-colors cursor-pointer ${
                                 slimeCareMode === 'melted'
                                   ? 'bg-[#765B48] text-[#FFF9EB]'
                                   : 'text-[#765B48] hover:text-[#553F30]'
                               }`}
                             >
-                              <Sun className="h-3 w-3" />
+                              <Sun className="h-3.5 w-3.5" />
                               <span>녹았을 때</span>
                             </button>
                             <button
                               type="button"
                               onClick={() => setSlimeCareMode('hard')}
-                              className={`inline-flex items-center gap-1 rounded-[9px] px-2.5 py-1 text-[11px] font-semibold transition-colors cursor-pointer ${
+                              className={`inline-flex min-h-[44px] items-center gap-1.5 rounded-[9px] px-3.5 py-2 text-sm sm:text-xs font-semibold transition-colors cursor-pointer ${
                                 slimeCareMode === 'hard'
                                   ? 'bg-[#765B48] text-[#FFF9EB]'
                                   : 'text-[#765B48] hover:text-[#553F30]'
                               }`}
                             >
-                              <Snowflake className="h-3 w-3" />
+                              <Snowflake className="h-3.5 w-3.5" />
                               <span>딱딱할 때</span>
                             </button>
                           </div>
                         </div>
-                        <div className="mt-3 text-xs leading-[1.7] text-[#765B48] break-keep">
+                        <div className="mt-3 text-sm sm:text-xs leading-[1.7] text-[#765B48] break-keep">
                           <div className="font-semibold text-[#553F30] mb-1">
                             {slimeCareMode === 'melted'
                               ? '슬라임이 녹았을 때 (끈적거릴 때)'
@@ -8545,9 +8570,9 @@ export default function App() {
                       <button
                         type="button"
                         onClick={() => openReviewComposer(selectedProduct.id)}
-                        className="inline-flex min-h-[36px] items-center gap-1.5 rounded-[13px] bg-[#765B48] px-4 py-1.5 text-xs font-semibold text-[#FFF9EB] hover:bg-[#553F30] transition-colors cursor-pointer"
+                        className="inline-flex min-h-[44px] items-center gap-1.5 rounded-[13px] bg-[#765B48] px-4 py-2 text-sm sm:text-xs font-semibold text-[#FFF9EB] hover:bg-[#553F30] transition-colors cursor-pointer"
                       >
-                        <PenLine className="h-3.5 w-3.5" />
+                        <PenLine className="h-4 w-4" />
                         <span>이 제품 후기 작성하기</span>
                       </button>
                     </div>
@@ -8585,21 +8610,21 @@ export default function App() {
                               {review.product}
                             </div>
                             {isOwner && !isConfirming && (
-                              <div className="flex items-center gap-1">
+                              <div className="flex items-center gap-2">
                                 <button
                                   type="button"
                                   onClick={() => openReviewEditor(review)}
-                                  className="inline-flex items-center gap-1 rounded-[9px] border border-[#765B48]/18 bg-[#FFF9EB] px-2 py-0.5 text-[11px] font-semibold text-[#765B48] hover:bg-[#F7E6A1] hover:text-[#553F30] transition-colors cursor-pointer"
+                                  className="inline-flex min-h-[36px] items-center gap-1 rounded-[9px] border border-[#765B48]/18 bg-[#FFF9EB] px-2.5 py-1 text-xs font-semibold text-[#765B48] hover:bg-[#F7E6A1] hover:text-[#553F30] transition-colors cursor-pointer"
                                 >
-                                  <Pencil className="h-3 w-3" />
+                                  <Pencil className="h-3.5 w-3.5" />
                                   수정
                                 </button>
                                 <button
                                   type="button"
                                   onClick={() => setConfirmDeleteReviewId(review.id)}
-                                  className="inline-flex items-center gap-1 rounded-[9px] border border-[#765B48]/18 bg-[#FFF9EB] px-2 py-0.5 text-[11px] font-semibold text-[#8C705B] hover:border-[#B91C1C]/35 hover:text-[#B91C1C] transition-colors cursor-pointer"
+                                  className="inline-flex min-h-[36px] items-center gap-1 rounded-[9px] border border-[#765B48]/18 bg-[#FFF9EB] px-2.5 py-1 text-xs font-semibold text-[#8C705B] hover:border-[#B91C1C]/35 hover:text-[#B91C1C] transition-colors cursor-pointer"
                                 >
-                                  <Trash2 className="h-3 w-3" />
+                                  <Trash2 className="h-3.5 w-3.5" />
                                   삭제
                                 </button>
                               </div>
@@ -8607,21 +8632,21 @@ export default function App() {
                           </div>
 
                           {isOwner && isConfirming && (
-                            <div className="mt-2.5 flex items-center justify-between gap-2 rounded-[12px] bg-[#F3D1DC]/35 px-3 py-2 text-xs">
+                            <div className="mt-2.5 flex flex-wrap items-center justify-between gap-2 rounded-[12px] bg-[#F3D1DC]/35 px-3 py-2 text-xs">
                               <span className="font-medium text-[#553F30]">이 후기를 삭제할까요?</span>
-                              <div className="flex items-center gap-1.5">
+                              <div className="flex items-center gap-2">
                                 <button
                                   type="button"
                                   disabled={deletingReviewId === review.id}
                                   onClick={() => handleDeleteReview(review.id)}
-                                  className="rounded-[8px] bg-[#B91C1C] px-2.5 py-1 text-[11px] font-semibold text-white hover:bg-[#991B1B] cursor-pointer disabled:opacity-50"
+                                  className="min-h-[36px] rounded-[8px] bg-[#B91C1C] px-3 py-1 text-xs font-semibold text-white hover:bg-[#991B1B] cursor-pointer disabled:opacity-50"
                                 >
                                   {deletingReviewId === review.id ? '삭제 중' : '삭제'}
                                 </button>
                                 <button
                                   type="button"
                                   onClick={() => setConfirmDeleteReviewId(null)}
-                                  className="rounded-[8px] border border-[#765B48]/20 bg-white px-2.5 py-1 text-[11px] font-semibold text-[#553F30] hover:bg-[#FFF9EB] cursor-pointer"
+                                  className="min-h-[36px] rounded-[8px] border border-[#765B48]/20 bg-white px-3 py-1 text-xs font-semibold text-[#553F30] hover:bg-[#FFF9EB] cursor-pointer"
                                 >
                                   취소
                                 </button>
@@ -8655,9 +8680,9 @@ export default function App() {
             aria-hidden="true"
           />
 
-          <div className="relative z-10 flex max-h-[90vh] w-full max-w-lg flex-col overflow-hidden rounded-[28px] border border-[#765B48]/20 bg-[#FFF9EB] text-[#553F30] shadow-2xl">
-            <div className="border-b border-[#765B48]/14 bg-[#F7E6A1] px-6 py-4 flex items-center justify-between gap-3">
-              <div>
+          <div className="relative z-10 flex max-h-[90dvh] w-full max-w-lg flex-col overflow-hidden rounded-[28px] border border-[#765B48]/20 bg-[#FFF9EB] text-[#553F30] shadow-2xl">
+            <div className="border-b border-[#765B48]/14 bg-[#F7E6A1] px-5 py-4 sm:px-6 flex items-center justify-between gap-3">
+              <div className="min-w-0">
                 <div className="text-[11px] font-semibold text-[#765B48]">
                   MELLOW PLAY REVIEW
                 </div>
@@ -8670,9 +8695,9 @@ export default function App() {
                 aria-label="후기 작성 창 닫기"
                 disabled={reviewSubmitting}
                 onClick={() => setReviewFormOpen(false)}
-                className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-[13px] border border-[#765B48]/20 bg-[#FFF9EB] text-[#553F30] hover:bg-[#765B48] hover:text-[#FFF9EB] transition-colors cursor-pointer disabled:opacity-50"
+                className="inline-flex h-11 w-11 min-h-[44px] min-w-[44px] shrink-0 items-center justify-center rounded-[13px] border border-[#765B48]/20 bg-[#FFF9EB] text-[#553F30] hover:bg-[#765B48] hover:text-[#FFF9EB] transition-colors cursor-pointer disabled:opacity-50"
               >
-                <X className="h-4 w-4" />
+                <X className="h-5 w-5" />
               </button>
             </div>
 

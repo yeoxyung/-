@@ -16,8 +16,18 @@
 }
 
 @layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
   html {
     scroll-behavior: smooth;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+    overflow-x: clip;
     background-color: var(--bg-cream);
     color: var(--cocoa);
     font-family: "Pretendard Variable", Pretendard, "Noto Sans KR", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "SamsungOne", "Malgun Gothic", sans-serif;
@@ -29,6 +39,8 @@
   }
 
   body {
+    width: 100%;
+    max-width: 100%;
     background-color: var(--bg-cream);
     color: var(--cocoa);
     min-height: 100vh;
@@ -39,10 +51,34 @@
     padding-bottom: env(safe-area-inset-bottom, 0px);
   }
 
+  #root {
+    width: 100%;
+    max-width: 100%;
+    min-height: 100vh;
+    min-height: 100dvh;
+    overflow-x: hidden;
+    overflow-x: clip;
+  }
+
   button,
+  input[type="button"],
+  input[type="submit"],
+  input[type="reset"] {
+    -webkit-appearance: none;
+    appearance: none;
+    touch-action: manipulation;
+  }
+
   a,
   [role="button"] {
     touch-action: manipulation;
+  }
+
+  img,
+  svg,
+  canvas,
+  video {
+    max-width: 100%;
   }
 
   h1, h2, h3, .font-display {

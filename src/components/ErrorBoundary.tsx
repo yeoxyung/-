@@ -28,7 +28,7 @@ export class ErrorBoundary extends React.Component<
   render() {
     if (this.state.hasError) {
       return (
-        <div className="min-h-screen flex items-center justify-center bg-[#FFF9EB] px-4 text-[#553F30]">
+        <div className="min-h-dvh w-full max-w-full overflow-x-hidden flex items-center justify-center bg-[#FFF9EB] px-4 text-[#553F30]">
           <div className="max-w-md w-full rounded-[24px] border border-[#765B48]/20 bg-white p-8 text-center shadow-sm">
             <h1 className="font-display text-2xl text-[#553F30]">
               잠시 연결이 고르지 못했어요
